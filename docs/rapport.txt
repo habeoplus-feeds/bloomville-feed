@@ -1,9 +1,8 @@
-Bloomville feed - run 2026-12-07 16:37
+Bloomville feed - run 2026-12-14 21:56
 Status: BIJGEWERKT
-Cursussen: 257
+Cursussen: 262
 XSD-fouten: 0
-Tijdelijk niet in feed (klassikaal zonder startdata): 38 - 1726, 1756, 1859, 1872, 1876, 1930, 1985, 2095, 2156, 2160, 2199, 2230, 2249, 2251, 2257, 2389, 2397, 2407, 2411, 2444, 2461, 2464, 2465, 2466, 2533, 2780, 2784, 3217, 3348, 3384, 3404, 3406, 3449, 3474, 3569, 3589, 3591, 3605
+Tijdelijk niet in feed (klassikaal zonder startdata): 34 - 1726, 1859, 1872, 1876, 1930, 1985, 2095, 2156, 2160, 2199, 2230, 2249, 2251, 2257, 2389, 2397, 2407, 2411, 2444, 2461, 2464, 2465, 2466, 2533, 3348, 3384, 3404, 3406, 3449, 3474, 3569, 3589, 3591, 3605
 
-Waarschuwingen (2):
+Waarschuwingen (1):
 - 3214 : kopje(s) niet gevonden op de website: diploma
-- 3278 : EDU-DEX programma niet op te halen (Exception calling "DownloadString" with "1" argument(s): "The remote server returned an error: (500) Internal Server Error.")

@@ -1347,6 +1347,15 @@
                     <Session StartDateTime="2027-05-26T09:00:00" EndDateTime="2028-02-02T17:00:00" />
                 </Sessions>
             </Class>
+            <Class>
+                <Code>1728-8DPFP01013</Code>
+                <Location>Breda</Location>
+                <DiscontinuedFrom>2027-11-08</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-11-08T09:00:00" EndDateTime="2028-06-12T17:00:00" />
+                </Sessions>
+            </Class>
         </Classes>
     </CourseTemplate>
     <CourseTemplate>
@@ -2990,6 +2999,86 @@
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
                     <Session StartDateTime="2027-05-21T09:00:00" EndDateTime="2027-07-16T17:00:00" />
+                </Sessions>
+            </Class>
+        </Classes>
+    </CourseTemplate>
+    <CourseTemplate>
+        <Code>1756</Code>
+        <Title>Masterclass Generatiemanagement</Title>
+        <Language>nl</Language>
+        <Duration>6</Duration>
+        <Description><![CDATA[Deze masterclass leert je generaties effectief te verbinden en hun unieke kwaliteiten te benutten.]]></Description>
+        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Masterclass Generatiemanagement je op</strong></p><ul><li>Je benut de kracht van verschillende generaties binnen jouw organisatie en creëert een productievere werkomgeving waar alle leeftijdsgroepen optimaal presteren.</li><li>Je past concrete strategieën toe om samenwerking tussen generaties te verbeteren en verzuim te verminderen door gericht generatiemanagement.</li><li>Je geeft effectief leiding aan diverse teams met verschillende verwachtingen en talenten, waardoor werktevredenheid en bedrijfsresultaten merkbaar verbeteren.</li></ul><p><strong>Praktijkgerichte opleiding in generatiemanagement voor adviseurs</strong></p><p>Deze intensieve masterclass van één dag geeft je als adviseur of intermediair op het gebied van risicomanagement en verzuim alle tools om generatiemanagement succesvol in te zetten. Door de interactieve opzet waarin college en praktijk worden afgewisseld, leer je direct toepasbare technieken die je meteen kunt gebruiken in je advieswerk. Je ontdekt hoe verschillende generaties optimaal kunnen samenwerken en hoe dit bijdraagt aan een gezondere, productievere organisatie.</p><p><strong>Specialistische training voor betere bedrijfsresultaten</strong></p><p>Als professional in risicomanagement en inkomen krijg je concrete strategieën aangereikt om verzuim te verminderen en productiviteit te verhogen door slim generatiemanagement. Je leert hoe je de unieke eigenschappen van elke generatie kunt benutten en omzet in zakelijk succes. Deze opleiding helpt je een positieve impact te maken op zowel werktevredenheid als bedrijfsresultaten van jouw klanten.</p><p><strong>Efficiënte opleiding met directe toegevoegde waarde</strong></p><p>In slechts één dag behandel je alle actuele thema's rondom generatiemanagement en ga je naar huis met praktische kennis die je direct kunt toepassen. Je ontwikkelt leiderschapsvaardigheden om diverse groepen werknemers met verschillende verwachtingen en talenten succesvol aan te sturen. Met 6 PE-punten voor het RVI of RM register investeer je slim in je professionele ontwikkeling en expertise.</p>]]></DescriptionLong>
+        <TargetAudience><![CDATA[<p>Deze masterclass is perfect voor adviseurs en intermediairs die werkzaam zijn op het gebied van risicomanagement, verzuim en inkomen. Je wilt je expertise uitbreiden met generatiemanagement om je klanten nog beter te kunnen adviseren. Of je nu zelfstandig werkt of bij een adviesbureau - je zoekt praktische tools om organisaties te helpen met hun generatie-uitdagingen en bedrijfsresultaten te verbeteren. Voor deelname aan deze opleiding wordt een hbo werk- en denkniveau verwacht.</p>]]></TargetAudience>
+        <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Deze masterclass heeft een interactieve opzet waarbij college en praktijk voortdurend worden afgewisseld. Je krijgt niet alleen theoretische kennis, maar werkt direct met praktijkcases die je meteen kunt toepassen in je advieswerk.</p><p>De docent begeleidt je door verschillende generatiemanagement-situaties en laat je ervaren hoe verschillende benaderingen werken. Door de wisselwerking tussen uitleg en praktijkoefeningen blijf je actief betrokken en onthoud je de leerstof beter.</p><p>De interactieve vorm zorgt ervoor dat je kunt doorvragen over specifieke uitdagingen in jouw werk. Je wisselt ervaringen uit met andere adviseurs en intermediairs, waardoor je verschillende perspectieven krijgt op generatiemanagement-vraagstukken. Zo bouw je ook een netwerk op van collega's die met vergelijkbare uitdagingen werken.</p><p><strong>Tijdsinvestering</strong></p><p>Deze masterclass vraagt slechts één dag van je tijd en behandelt alle actuele thema's rondom generatiemanagement in een compacte, intensieve bijeenkomst. Je kunt deelnemen van 09:30 tot 16:30 uur, 10:00 tot 17:00 uur of 13:30 tot 20:30 uur. Voor de exacte tijden verwijzen wij je naar het rooster, dat je kunt opvragen bij de opleidingsmanager. Je hoeft geen weken of maanden te investeren - in één dag krijg je alle kennis en praktische tools die je nodig hebt.</p><p>Door de compacte tijdsinvestering kun je snel resultaat zien en direct profiteren van je nieuwe expertise in generatiemanagement. Je investeert slim in één dag en haalt er jarenlang voordeel uit in je professionele praktijk.</p>]]></CourseFormat>
+        <CertValue><![CDATA[<p>Na het succesvol afronden van deze masterclass ontvang je een bewijs van deelname dat jouw expertise in generatiemanagement bevestigt. Je PE-uren worden automatisch bijgeschreven in het RVI en/of RM register, waardoor je 6 waardevolle PE-punten ontvangt. Dit certificaat toont aan dat je beschikt over actuele kennis en praktische vaardigheden om organisaties te adviseren over het effectief managen van verschillende generaties. Het bewijs van deelname versterkt je professionele positie en geeft vertrouwen aan klanten die zoeken naar specialistische expertise in generatiemanagement.</p>]]></CertValue>
+        <Level>HBO</Level>
+        <PriceBase>
+            <Price from="2026-01-01">
+                <Base>455,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>455,00</VatFree>
+            </Price>
+        </PriceBase>
+        <PriceEnrol>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceEnrol>
+        <PriceMaterialLow>
+            <Price from="2026-01-01">
+                <Base>25,00</Base>
+                <Vat>2,25</Vat>
+                <VatFree>27,25</VatFree>
+            </Price>
+        </PriceMaterialLow>
+        <PriceMaterialHigh>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceMaterialHigh>
+        <PriceArrFacLow>
+            <Price from="2026-01-01">
+                <Base>35,00</Base>
+                <Vat>3,15</Vat>
+                <VatFree>38,15</VatFree>
+            </Price>
+        </PriceArrFacLow>
+        <PriceArrFacHigh>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceArrFacHigh>
+        <PriceExam>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceExam>
+        <PriceOvernight>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceOvernight>
+        <Delivery>instructor-led</Delivery>
+        <Classes>
+            <Class>
+                <Code>1756-8BGEN01006</Code>
+                <Location>Breda</Location>
+                <DiscontinuedFrom>2027-11-02</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-11-02T09:00:00" EndDateTime="2027-11-02T17:00:00" />
                 </Sessions>
             </Class>
         </Classes>
@@ -4688,6 +4777,15 @@
         <Delivery>instructor-led</Delivery>
         <Classes>
             <Class>
+                <Code>1838-8BADV01019</Code>
+                <Location>Breda</Location>
+                <DiscontinuedFrom>2027-05-11</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-05-11T09:00:00" EndDateTime="2027-05-11T17:00:00" />
+                </Sessions>
+            </Class>
+            <Class>
                 <Code>1838-8BADV01018</Code>
                 <Location>Nijkerk</Location>
                 <DiscontinuedFrom>2027-11-25</DiscontinuedFrom>
@@ -5222,15 +5320,6 @@
         <Delivery>instructor-led</Delivery>
         <Classes>
             <Class>
-                <Code>1878-8BVAS01062</Code>
-                <Location>Utrecht</Location>
-                <DiscontinuedFrom>2026-12-11</DiscontinuedFrom>
-                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
-                <Sessions>
-                    <Session StartDateTime="2026-12-11T09:00:00" EndDateTime="2026-12-11T17:00:00" />
-                </Sessions>
-            </Class>
-            <Class>
                 <Code>1878-8BVAS01075</Code>
                 <Location>Breda</Location>
                 <DiscontinuedFrom>2027-01-25</DiscontinuedFrom>
@@ -5246,6 +5335,15 @@
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
                     <Session StartDateTime="2027-10-12T09:00:00" EndDateTime="2027-10-12T17:00:00" />
+                </Sessions>
+            </Class>
+            <Class>
+                <Code>1878-8BVAS01076</Code>
+                <Location>Virtual</Location>
+                <DiscontinuedFrom>2027-11-02</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-11-02T09:00:00" EndDateTime="2027-11-03T17:00:00" />
                 </Sessions>
             </Class>
             <Class>
@@ -6785,15 +6883,6 @@
         </PriceOvernight>
         <Delivery>instructor-led</Delivery>
         <Classes>
-            <Class>
-                <Code>1910-8DPEF01035</Code>
-                <Location>Breda</Location>
-                <DiscontinuedFrom>2026-12-08</DiscontinuedFrom>
-                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
-                <Sessions>
-                    <Session StartDateTime="2026-12-08T09:00:00" EndDateTime="2026-12-08T17:00:00" />
-                </Sessions>
-            </Class>
             <Class>
                 <Code>1910-8DPEF01038</Code>
                 <Location>Breda</Location>
@@ -12716,19 +12805,46 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
             <Class>
                 <Code>2126-3APAA02031</Code>
                 <Location>Breda</Location>
-                <DiscontinuedFrom>2027-02-19</DiscontinuedFrom>
+                <DiscontinuedFrom>2027-01-29</DiscontinuedFrom>
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
-                    <Session StartDateTime="2027-02-19T09:00:00" EndDateTime="2029-02-02T17:00:00" />
+                    <Session StartDateTime="2027-01-29T09:00:00" EndDateTime="2029-02-02T17:00:00" />
                 </Sessions>
             </Class>
             <Class>
                 <Code>2126-3APAA02032</Code>
                 <Location>Rotterdam</Location>
-                <DiscontinuedFrom>2027-02-19</DiscontinuedFrom>
+                <DiscontinuedFrom>2027-01-29</DiscontinuedFrom>
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
-                    <Session StartDateTime="2027-02-19T09:00:00" EndDateTime="2029-02-02T17:00:00" />
+                    <Session StartDateTime="2027-01-29T09:00:00" EndDateTime="2029-02-02T17:00:00" />
+                </Sessions>
+            </Class>
+            <Class>
+                <Code>2126-3APAA02034</Code>
+                <Location>Utrecht</Location>
+                <DiscontinuedFrom>2027-01-29</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-01-29T09:00:00" EndDateTime="2029-02-02T17:00:00" />
+                </Sessions>
+            </Class>
+            <Class>
+                <Code>2126-3APAA02035</Code>
+                <Location>Amsterdam</Location>
+                <DiscontinuedFrom>2027-01-29</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-01-29T09:00:00" EndDateTime="2029-02-02T17:00:00" />
+                </Sessions>
+            </Class>
+            <Class>
+                <Code>2126-3APAA02038</Code>
+                <Location>Den Bosch</Location>
+                <DiscontinuedFrom>2027-01-29</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-01-29T09:00:00" EndDateTime="2029-02-02T17:00:00" />
                 </Sessions>
             </Class>
             <Class>
@@ -12741,35 +12857,8 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
                 </Sessions>
             </Class>
             <Class>
-                <Code>2126-3APAA02034</Code>
-                <Location>Utrecht</Location>
-                <DiscontinuedFrom>2027-02-19</DiscontinuedFrom>
-                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
-                <Sessions>
-                    <Session StartDateTime="2027-02-19T09:00:00" EndDateTime="2029-02-02T17:00:00" />
-                </Sessions>
-            </Class>
-            <Class>
-                <Code>2126-3APAA02035</Code>
-                <Location>Amsterdam</Location>
-                <DiscontinuedFrom>2027-02-19</DiscontinuedFrom>
-                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
-                <Sessions>
-                    <Session StartDateTime="2027-02-19T09:00:00" EndDateTime="2029-02-02T17:00:00" />
-                </Sessions>
-            </Class>
-            <Class>
                 <Code>2126-3APAA02036</Code>
                 <Location>Eindhoven</Location>
-                <DiscontinuedFrom>2027-02-19</DiscontinuedFrom>
-                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
-                <Sessions>
-                    <Session StartDateTime="2027-02-19T09:00:00" EndDateTime="2029-02-02T17:00:00" />
-                </Sessions>
-            </Class>
-            <Class>
-                <Code>2126-3APAA02038</Code>
-                <Location>Den Bosch</Location>
                 <DiscontinuedFrom>2027-02-19</DiscontinuedFrom>
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
@@ -13719,10 +13808,10 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         <Language>nl</Language>
         <Duration>160</Duration>
         <Description><![CDATA[Word expert in astma en COPD: zet zelfstandig spreekuur op, begeleid rokers met stoppen, pas spirometrie toe en versterk je rol in de huisartsenzorg.]]></Description>
-        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Astma en COPD je op</strong></p><ul><li>Je zet zelfstandig een spreekuur astma en COPD op en voert dit professioneel uit.</li><li>Je herkent de klachten van de patiënten met astma of COPD en gebruikt de juiste tools om die in kaart te brengen.</li><li>Je beschikt over consultvaardigheden waarmee je individuele zorgplannen toepast en zorgvragers begeleidt.</li></ul><p><strong>Word specialist in astma en COPD zorgverlening </strong></p><p>Deze opleiding Astma en COPD ontwikkelt je tot een expert in luchtwegaandoeningen binnen de huisartsenzorg. Je verdiept je kennis van anatomie, fysiologie en pathologie van astma en COPD, en leert werken met relevante NHG-standaarden. Door het geflexibiliseerde programma volg je leeractiviteiten die perfect aansluiten bij jouw werkcontext en opleidingsbehoefte.</p><p><strong>Ontwikkel consultvaardigheden voor effectieve astma en COPD begeleiding</strong></p><p>In deze opleiding versterk je je consultvaardigheden op het gebied van anamnese, evaluatie van klachten en voorlichting over ziektebeelden. Je leert de ernst van lichamelijke klachten in beeld brengen met verschillende scorelijsten en wordt bekwaam in het beoordelen en evalueren van behandeleffecten. Deze vaardigheden pas je direct toe in jouw dagelijkse praktijk.</p><p><strong>Opleiding gebaseerd op de praktijk</strong></p><p>Je werkt in leerteams met ervaren docenten uit de beroepspraktijk, waardoor je optimaal profiteert van elkaars praktijkervaring en direct toepasbare kennis opdoet. Dit bereid je goed voor op een mooie carrière in de huisartsenzorg.</p>]]></DescriptionLong>
-        <TargetAudience><![CDATA[<p>Je hebt een afgeronde zorg gerelateerde hbo-opleiding zoals fysiotherapie, ergo therapie diëtiek en verloskunde, of een afgeronde mbo-v en hbo-v opleiding . Wil je jouw kennis van astma en COPD verdiepen? Dan is deze opleiding is perfect voor jou en ook voor professionals in verpleeghuizen of gehandicaptenzorg die een specialistische rol vervullen. Je hebt minimaal 8 uur per week een werkplek nodig in een huisartsenpraktijk of langdurige zorgorganisatie.</p>]]></TargetAudience>
-        <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Dit geflexibiliseerde opleidingstraject laat je leeractiviteiten volgen die perfect aansluiten bij jouw werkcontext en opleidingsbehoefte. Het programma wordt aangeboden op basis van sociaal leren met interactieve en praktijkgerichte leermiddelen. Je werkt in leerteams aan opdrachten, deels onder begeleiding van een docent uit de beroepspraktijk. Binnen het leerteam bespreek je opdrachten, geef je elkaar feedback en zoek je samen naar oplossingen voor vraagstukken uit de praktijk. Jouw eigen praktijkervaring en die van andere deelnemers worden volledig geïntegreerd in het programma. Het vergroten van je persoonlijke effectiviteit en verbeteren van communicatievaardigheden lopen als rode draad door de opleiding. Je werkt toe naar een praktijkgericht eindproduct per opleiding. De opleiding wordt afgesloten met een eindtoets: een integrale beroepsprestatie.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2168">brochure</a>.</p><p><strong>Tijdsinvestering</strong></p><p>Deze opleiding Astma en COPD is slim ingericht om perfect te combineren met jouw werkschema. Je volgt wekelijkse bijeenkomsten in de middag en avond van 14:00 tot 21:00 uur met een pauze van 17:00 tot 18:00 uur. De startdag van je opleiding wordt jouw vaste lesdag, zodat je dit goed kunt inplannen naast je werk. De ene week werk je met een ervaren docent uit de praktijk, de andere week met jouw leerteam en/of zelfstandig. Zowel individueel als met je leerteam werk je toe naar een praktijkgericht eindproduct per opleiding. De gemiddelde studiebelasting bedraagt ongeveer 10 uur per week naast de bijeenkomsten en je werkplek. Het programma sluit naadloos aan bij jouw stage- of opleidingsplek, waardoor je direct kunt toepassen wat je leert. Zo ontwikkel je expertise in luchtwegaandoeningen zonder dat dit ten koste gaat van jouw werk-privé balans.</p>]]></CourseFormat>
-        <CertValue><![CDATA[<p>Na het succesvol afronden van deze praktijkgerichte opleiding ontvang je het erkende certificaat Astma en COPD. Dit certificaat bevestigt jouw expertise in luchtwegaandoeningen en consultvaardigheden binnen de huisartsenzorg. Het certificaat opent nieuwe mogelijkheden voor specialisatie en carrièreontwikkeling in de eerstelijnszorg. Je kunt je professionele groei voortzetten met vervolgopleidingen zoals <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkondersteuner-de-huisartsenzorg-poh">Praktijkondersteuner in de huisartsenzorg</a> of <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkverpleegkundige-de-huisartsenzorg-pvk">Praktijkverpleegkundige in de huisartsenzorg</a>. Deze kwalificatie versterkt jouw positie als specialist in de zorg voor mensen met luchtwegaandoeningen.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2168">brochure</a>.</p>]]></CertValue>
+        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Astma en COPD je op</strong></p><ul><li>Je zet zelfstandig een spreekuur astma en COPD op en voert dit professioneel uit.</li><li>Je herkent de klachten van de patiënten met astma of COPD en gebruikt de juiste tools om die in kaart te brengen.</li><li>Je beschikt over consultvaardigheden waarmee je individuele zorgplannen toepast en zorgvragers begeleidt.</li></ul><p><strong>Word specialist in astma en COPD zorgverlening </strong></p><p>Deze opleiding Astma en COPD ontwikkelt je tot een expert in luchtwegaandoeningen binnen de huisartsenzorg. Je verdiept je kennis van anatomie, fysiologie en pathologie van astma en COPD, en leert werken met relevante NHG-standaarden. Door het geflexibiliseerde programma volg je leeractiviteiten die goed aansluiten bij jouw werkcontext en opleidingsbehoefte.</p><p><strong>Ontwikkel consultvaardigheden voor effectieve astma en COPD begeleiding</strong></p><p>In deze opleiding versterk je je consultvaardigheden op het gebied van anamnese, evaluatie van klachten en voorlichting over ziektebeelden. Je leert de ernst van lichamelijke klachten in beeld brengen met verschillende scorelijsten en wordt bekwaam in het beoordelen en evalueren van behandeleffecten. Deze vaardigheden pas je direct toe in jouw dagelijkse praktijk.</p><p><strong>Opleiding gebaseerd op de <a href="https://habeoplus.nl/habeoplus-ervaringen#paragraph-4232">praktijk</a></strong></p><p>Je werkt in leerteams met ervaren docenten uit de beroepspraktijk, waardoor je optimaal profiteert van elkaars praktijkervaring en direct toepasbare kennis opdoet. Dit bereidt je goed voor op een mooie carrière in de huisartsenzorg.</p>]]></DescriptionLong>
+        <TargetAudience><![CDATA[<p>Je hebt een afgeronde zorggerelateerde hbo-opleiding zoals fysiotherapie, ergo therapie diëtiek en verloskunde, of een afgeronde mbo-v en hbo-v opleiding . Wil je jouw kennis van astma en COPD verdiepen? Dan is deze opleiding is perfect voor jou en ook voor professionals in verpleeghuizen of gehandicaptenzorg die een specialistische rol vervullen. Je hebt minimaal 8 uur per week een werkplek nodig in een huisartsenpraktijk of langdurige zorgorganisatie.</p>]]></TargetAudience>
+        <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Dit geflexibiliseerde opleidingstraject laat je leeractiviteiten volgen die perfect aansluiten bij jouw werkcontext en opleidingsbehoefte. Het programma wordt aangeboden op basis van sociaal leren met interactieve en praktijkgerichte leermiddelen. Je werkt in leerteams aan opdrachten, deels onder begeleiding van een docent uit de beroepspraktijk. Binnen het leerteam bespreek je opdrachten, geef je elkaar feedback en zoek je samen naar oplossingen voor vraagstukken uit de praktijk. Jouw eigen praktijkervaring en die van andere deelnemers worden volledig geïntegreerd in het programma. Het vergroten van je persoonlijke effectiviteit en verbeteren van communicatievaardigheden lopen als rode draad door de opleiding. Je werkt toe naar een praktijkgericht eindproduct per opleiding. De opleiding wordt afgesloten met een eindtoets: een integrale beroepsprestatie.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2168">brochure</a>.</p><p><strong>Tijdsinvestering</strong></p><p>Deze opleiding Astma en COPD is slim ingericht om perfect te combineren met jouw werkschema. Je volgt wekelijkse bijeenkomsten in de middag en avond van 14:00 tot 21:00 uur met een pauze van 17:00 tot 18:00 uur. De startdag van je opleiding wordt jouw vaste lesdag, zodat je dit goed kunt inplannen naast je werk. De ene week werk je met een ervaren docent uit de praktijk, de andere week met jouw leerteam en/of zelfstandig. Zowel individueel als met je leerteam werk je toe naar een praktijkgericht eindproduct per opleiding. De gemiddelde studiebelasting bedraagt ongeveer 10 uur per week naast de bijeenkomsten en je werkplek. Het programma sluit naadloos aan bij jouw stage- of opleidingsplek, waardoor je direct kunt toepassen wat je leert. Zo ontwikkel je expertise in luchtwegaandoeningen zonder dat dit ten koste gaat van jouw werk-privébalans.</p>]]></CourseFormat>
+        <CertValue><![CDATA[<p>Na het succesvol afronden van deze praktijkgerichte opleiding ontvang je het certificaat Astma en COPD. Dit certificaat bevestigt jouw expertise in luchtwegaandoeningen en consultvaardigheden binnen de huisartsenzorg. Het certificaat opent nieuwe mogelijkheden voor specialisatie en carrièreontwikkeling in de eerstelijnszorg. Je kunt je professionele groei voortzetten met vervolgopleidingen zoals <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkondersteuner-de-huisartsenzorg-poh">Praktijkondersteuner in de huisartsenzorg</a> of <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkverpleegkundige-de-huisartsenzorg-pvk">Praktijkverpleegkundige in de huisartsenzorg</a>. Deze kwalificatie versterkt jouw positie als specialist in de zorg voor mensen met luchtwegaandoeningen.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2168">brochure</a>.</p>]]></CertValue>
         <Level>HBO</Level>
         <PriceBase>
             <Price from="2026-01-01">
@@ -14417,6 +14506,95 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         </Classes>
     </CourseTemplate>
     <CourseTemplate>
+        <Code>2205</Code>
+        <Title>Diabetes type 2</Title>
+        <Language>nl</Language>
+        <Duration>210</Duration>
+        <Description><![CDATA[Word expert in diabeteszorg: start spreekuren, vertaal kennis naar behandelplan en versterk zelfmanagement van diabetes type 2 patiënten.]]></Description>
+        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Diabetes type 2 je op</strong></p><ul><li>Je zet zelfstandig een spreekuur diabetes type 2 op en integreert medisch inhoudelijke kennis binnen het consult.</li><li>Je vertaalt opgedane kennis naar individuele behandelplannen inclusief leefstijladviezen en bevordert zelfmanagement van cliënten.</li><li>Je beschikt over consultvaardigheden voor anamnese, evaluatie en voorlichting om streefdoelen te beoordelen en behandeleffecten te evalueren.</li></ul><p><strong>Specialiseer je in diabetes type 2</strong></p><p>Deze praktijkgerichte opleiding verdiept je kennis van anatomie, fysiologie en pathologie van diabetes mellitus type 2. Je werkt met relevante NHG-standaarden en ontwikkelt vaardigheden om indicatiestelling, contra-indicaties en bijwerkingen van medicamenteuze behandeling toe te passen. Door leerteams en praktijkervaring heb je expertise die je direct kunt gebruiken in je dagelijkse werk als praktijkondersteuner of praktijkverpleegkundige.</p><p><strong>Sterke consultvaardigheden voor diabeteszorg</strong></p><p>Met deze Diabetes type 2 opleiding ontwikkel je sterke consultvaardigheden die essentieel zijn voor effectieve diabeteszorg. Je neemt anamneses af, evalueert klachten en geeft voorlichting over ziektebeelden. Deze vaardigheden stellen je in staat individuele zorgplannen toe te passen en behandeleffecten professioneel te beoordelen. Het programma wordt afgesloten met een integrale beroepsprestatie die je praktijkkennis toetst.</p><p><strong>Bevorder zelfmanagement en therapietrouw van diabetespatiënten</strong></p><p>Je bevordert het zelfmanagement en de therapietrouw van diabetespatiënten effectief. Je hebt vaardigheden ontwikkeld om individuele behandelplannen op te stellen met passende leefstijladviezen. Door sociaal leren en interactieve werkvormen heb je je communicatieve vaardigheden en persoonlijke effectiviteit versterkt, wat essentieel is voor het begeleiden van diabetespatiënten naar betere gezondheidsuitkomsten.</p>]]></DescriptionLong>
+        <TargetAudience><![CDATA[<p>Je hebt een afgeronde zorg gerelateerde hbo-opleiding zoals fysiotherapie, ergo therapie diëtiek en verloskunde, of een afgeronde mbo-v en hbo-v opleiding. Je wilt je kennis van Diabetes type 2 verdiepen. Ook geschikt voor praktijkverpleegkundigen in verpleeghuizen of gehandicaptenzorg die een specialistische diabetes rol vervullen. Je hebt minimaal 8 uur per week een werkplek in een huisartsenpraktijk of organisatie voor langdurige zorg.</p>]]></TargetAudience>
+        <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Het opleidingstraject is geflexibiliseerd, zodat je leeractiviteiten volgt die aansluiten bij jouw werkcontext en opleidingsbehoefte. Het programma is gebaseerd op sociaal leren met interactieve en praktijkgerichte, innovatieve leermiddelen en onderwijsvormen. Je werkt in leerteams aan leeractiviteiten, deels met een ervaren praktijkdocent uit de beroepspraktijk. Binnen het leerteam bespreek je opdrachten, geef je elkaar feedback en zoek je samen naar oplossingen voor praktijkvraagstukken. Je eigen praktijkervaring en die van medestudenten worden volledig in het programma geïntegreerd. Het vergroten van je persoonlijke effectiviteit en verbeteren van communicatievaardigheden loopt als rode draad door de opleiding. Je werkt individueel en met je leerteam toe naar een praktijkgericht eindproduct per opleiding. De opleiding wordt afgesloten met een eindtoets: een integrale beroepsprestatie.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2205">brochure</a>.</p><p><strong>Tijdsinvestering</strong></p><p>Deze opleiding Diabetes type 2 is slim ingericht om perfect te combineren met jouw werkschema. Je volgt wekelijkse bijeenkomsten in de middag en avond van 14:00 tot 21:00 uur met een pauze van 17:00 tot 18:00 uur. De startdag van je opleiding wordt jouw vaste lesdag, zodat je dit goed kunt inplannen naast je werk. De ene week werk je met een ervaren docent uit de praktijk, de andere week met jouw leerteam en/of zelfstandig. Zowel individueel als met je leerteam werk je toe naar een praktijkgericht eindproduct per opleiding. De gemiddelde studiebelasting bedraagt ongeveer 10 uur per week naast de bijeenkomsten en je werkplek. Het programma sluit naadloos aan bij jouw stage- of opleidingsplek, waardoor je direct kunt toepassen wat je leert. Het geflexibiliseerde karakter van het programma zorgt ervoor dat je leeractiviteiten volgt die perfect aansluiten bij jouw werkcontext en opleidingsbehoefte.</p>]]></CourseFormat>
+        <CertValue><![CDATA[<p>Na succesvolle afronding ontvang je een certificaat Diabetes type 2 dat je expertise in gespecialiseerde diabeteszorg bevestigt. Dit certificaat toont aan dat je zelfstandig een spreekuur diabetes type 2 kunt opzetten en beschikt over alle benodigde consultvaardigheden. Met deze kwalificatie kun je doorgroeien naar vervolgopleidingen zoals <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkondersteuner-de-huisartsenzorg-poh">Praktijkondersteuner in de huisartsenzorg</a> of <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkverpleegkundige-de-huisartsenzorg-pvk">Praktijkverpleegkundige in de huisartsenzorg</a>. Het certificaat biedt mogelijkheden voor specialisatie binnen de eerstelijns gezondheidszorg en vergroot je kansen op een leidinggevende of expertrol.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2205">brochure</a>.</p>]]></CertValue>
+        <Level>HBO</Level>
+        <PriceBase>
+            <Price from="2026-01-01">
+                <Base>1860,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>1860,00</VatFree>
+            </Price>
+        </PriceBase>
+        <PriceEnrol>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceEnrol>
+        <PriceMaterialLow>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceMaterialLow>
+        <PriceMaterialHigh>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceMaterialHigh>
+        <PriceArrFacLow>
+            <Price from="2026-01-01">
+                <Base>200,00</Base>
+                <Vat>18,00</Vat>
+                <VatFree>218,00</VatFree>
+            </Price>
+        </PriceArrFacLow>
+        <PriceArrFacHigh>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceArrFacHigh>
+        <PriceExam>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceExam>
+        <PriceOvernight>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceOvernight>
+        <Delivery>instructor-led</Delivery>
+        <Classes>
+            <Class>
+                <Code>2205-2BDMC02003</Code>
+                <Location>Utrecht</Location>
+                <DiscontinuedFrom>2027-02-08</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-02-08T09:00:00" EndDateTime="2027-04-19T17:00:00" />
+                </Sessions>
+            </Class>
+            <Class>
+                <Code>2205-2BDMC02005</Code>
+                <Location>Utrecht</Location>
+                <DiscontinuedFrom>2027-08-30</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-08-30T09:00:00" EndDateTime="2027-11-08T17:00:00" />
+                </Sessions>
+            </Class>
+        </Classes>
+    </CourseTemplate>
+    <CourseTemplate>
         <Code>2207</Code>
         <Title>Ergonomie en fysieke belasting in het laboratorium</Title>
         <Language>nl</Language>
@@ -15071,7 +15249,7 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         <Language>nl</Language>
         <Duration>210</Duration>
         <Description><![CDATA[Word dé expert in hart- en vaatzorg binnen de huisartspraktijk – combineer verdieping, praktijk én erkenning in één opleiding.]]></Description>
-        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Hart- en vaatziekten en chronische nierschade je op</strong></p><ul><li>Je zet zelfstandig een spreekuur op voor patiënten met hart- en vaatziekten en chronische nierschade.</li><li>Je integreert medisch inhoudelijke kennis over medicamenteuze behandelingen inclusief indicatiestelling, contra-indicaties en bijwerkingen.</li><li>Je ontwikkelt individuele behandelplannen en bevordert het zelfmanagement en de therapietrouw van zorgvragers.</li></ul><p><strong>Word expert in hart- en vaatziekten door deze gespecialiseerde opleiding</strong></p><p>Deze opleiding Hart- en vaatziekten en chronische nierschade maakt je tot een specialist in cardiovasculaire zorg binnen de huisartspraktijk en de gestructureerde aanpak en behandeling (CVRM). Je verdiept je kennis van anatomie, fysiologie en pathologie van hart- en vaatziekten en chronische nierschade, aangevuld met de meest actuele NHG-standaarden. Het geflexibiliseerde programma past zich aan jouw werk en opleidingsbehoefte aan.</p><p><strong>Ontwikkel consultvaardigheden voor effectieve cardiovasculaire zorgverlening</strong></p><p>In deze praktijkgerichte opleiding versterk je jouw consultvaardigheden op gebied van anamnese, evaluatie van klachten en voorlichting over complexe ziektebeelden. Je leert individuele zorgplannen toepassen en wordt bekwaam in het beoordelen en evalueren van streefdoelen. Door sociaal leren met interactieve leermiddelen ontwikkel je samen met medestudenten praktische oplossingen voor dagelijkse vraagstukken.</p><p><strong>Behaal een erkend certificaat dat jouw expertise in hart- en vaatzorg bevestigt</strong></p><p>Het programma wordt uitgevoerd door ervaren docenten uit de beroepspraktijk, waardoor je direct profiteert van hun praktijkervaring. Je eigen ervaring en die van andere deelnemers worden geïntegreerd in het leerproces voor maximaal leerrendement.</p>]]></DescriptionLong>
+        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Hart- en vaatziekten en chronische nierschade je op</strong></p><ul><li>Je zet zelfstandig een spreekuur op voor patiënten met hart- en vaatziekten en chronische nierschade.</li><li>Je integreert medisch inhoudelijke kennis over medicamenteuze behandelingen inclusief indicatiestelling, contra-indicaties en bijwerkingen.</li><li>Je ontwikkelt individuele behandelplannen en bevordert het zelfmanagement en de therapietrouw van zorgvragers.</li></ul><p><strong>Word expert in hart- en vaatziekten door deze gespecialiseerde opleiding</strong></p><p>In deze opleiding leer je cardiovasculair risicomanagement (CVRM) toepassen in de huisartspraktijk: de gestructureerde aanpak en behandeling van patiënten met hart- en vaatziekten. Je verdiept je kennis van anatomie, fysiologie en pathologie van hart- en vaatziekten en chronische nierschade, aangevuld met de meest actuele NHG-standaarden. Het geflexibiliseerde programma past zich aan jouw werk en opleidingsbehoefte aan.</p><p><strong>Ontwikkel consultvaardigheden voor effectieve cardiovasculaire zorgverlening</strong></p><p>In deze praktijkgerichte opleiding versterk je jouw consultvaardigheden op gebied van anamnese, evaluatie van klachten en voorlichting over complexe ziektebeelden. Je leert individuele zorgplannen toepassen en wordt bekwaam in het beoordelen en evalueren van streefdoelen. Door sociaal leren met interactieve leermiddelen ontwikkel je samen met mededeelnemers praktische oplossingen voor dagelijkse vraagstukken.</p><p><strong>Praktijkgericht leren met docenten uit de huisartsenzorg</strong></p><p>Het programma wordt uitgevoerd door ervaren docenten uit de beroepspraktijk, waardoor je direct profiteert van hun praktijkervaring. Je eigen ervaring en die van andere deelnemers worden geïntegreerd in het leerproces.</p>]]></DescriptionLong>
         <TargetAudience><![CDATA[<p>Je hebt een afgeronde zorg gerelateerde hbo-opleiding zoals fysiotherapie, ergo therapie diëtiek en verloskunde, of een afgeronde mbo-v en hbo-v opleiding. Wil je jouw kennis van hart- en vaatziekten en chronische nierschade verdiepen? Deze opleiding is perfect voor jou en ook voor professionals in verpleeghuizen of gehandicaptenzorg die een specialistische rol vervullen. Je hebt minimaal 8 uur per week een werkplek nodig in een huisartsenpraktijk of langdurige zorgorganisatie.</p>]]></TargetAudience>
         <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Dit geflexibiliseerde opleidingstraject laat je leeractiviteiten volgen die perfect aansluiten bij jouw werk en opleidingsbehoefte. Het programma wordt aangeboden op basis van sociaal leren met interactieve en praktijkgerichte leermiddelen. Je werkt in leerteams aan opdrachten, deels onder begeleiding van een docent uit de beroepspraktijk. Binnen het leerteam bespreek je opdrachten, geef je elkaar feedback en zoek je samen naar oplossingen voor vraagstukken uit de praktijk. Jouw eigen praktijkervaring en die van andere deelnemers worden volledig geïntegreerd in het programma. Het vergroten van je persoonlijke effectiviteit en verbeteren van communicatievaardigheden lopen als rode draad door de opleiding. Je werkt toe naar een praktijkgericht eindproduct per opleiding. De opleiding wordt afgesloten met een eindtoets: een integrale beroepsprestatie.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2238">brochure</a>.</p><p><strong>Tijdsinvestering</strong></p><p>Deze opleiding Hart- en vaatziekten en chronische nierschade is slim ingericht om perfect te combineren met jouw werkschema. Je volgt wekelijkse bijeenkomsten in de middag en avond van 14:00 tot 21:00 uur met een pauze van 17:00 tot 18:00 uur. De startdag van je opleiding wordt jouw vaste lesdag, zodat je dit goed kunt inplannen naast je werk. De ene week werk je met een ervaren docent uit de praktijk, de andere week met jouw leerteam en/of zelfstandig. Zowel individueel als met je leerteam werk je toe naar een praktijkgericht eindproduct per opleiding. De gemiddelde studiebelasting bedraagt ongeveer 10 uur per week naast de bijeenkomsten en je werkplek. Het programma sluit naadloos aan bij jouw stage- of opleidingsplek, waardoor je direct kunt toepassen wat je leert. Zo ontwikkel je expertise in cardiovasculaire zorg zonder dat dit ten koste gaat van jouw werk-privé balans.</p>]]></CourseFormat>
         <CertValue><![CDATA[<p>Na het succesvol afronden van deze praktijkgerichte opleiding ontvang je een erkend certificaat Hart- en vaatziekten en chronische nierschade. Dit certificaat bevestigt jouw specialistische expertise in cardiovasculaire zorg en chronische nierschade binnen de huisartsenzorg. Het certificaat opent nieuwe mogelijkheden voor carrièreontwikkeling en specialisatie in de eerstelijnszorg. Je kunt je professionele groei voortzetten met vervolgopleidingen zoals <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkondersteuner-de-huisartsenzorg-poh">Praktijkondersteuner in de huisartsenzorg</a> of <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkverpleegkundige-de-huisartsenzorg-pvk">Praktijkverpleegkundige in de huisartsenzorg</a>. Deze kwalificatie versterkt jouw positie als specialist in de zorg voor patiënten met hart- en vaatziekten.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2238">brochure</a>.</p>]]></CertValue>
@@ -15651,15 +15829,6 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         <Delivery>instructor-led</Delivery>
         <Classes>
             <Class>
-                <Code>2262-6FIAK01016</Code>
-                <Location>Breda</Location>
-                <DiscontinuedFrom>2027-01-25</DiscontinuedFrom>
-                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
-                <Sessions>
-                    <Session StartDateTime="2027-01-25T09:00:00" EndDateTime="2027-01-26T17:00:00" />
-                </Sessions>
-            </Class>
-            <Class>
                 <Code>2262-6FIAK01017</Code>
                 <Location>Breda</Location>
                 <DiscontinuedFrom>2027-06-07</DiscontinuedFrom>
@@ -16210,7 +16379,7 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         <Language>nl</Language>
         <Duration>110</Duration>
         <Description><![CDATA[Word expert in ouderenzorg: herken kwetsbaarheid, ondersteun mantelzorg, signaleer mishandeling en optimaliseer zorg voor chronisch zieke ouderen.]]></Description>
-        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Kwetsbare ouderen in de huisartsenzorg je op</strong></p><ul><li>Je herkent kwetsbare ouderen en brengt verschillende ziektebeelden vanuit diverse perspectieven effectief in kaart.</li><li>Je analyseert draagkracht en draaglast van mantelzorg en optimaliseert de zorg voor chronisch zieke ouderen.</li><li>Je herkent signalen van ouderenmishandeling en ontwikkelt handelingsalternatieven door kritische zelfreflectie.</li></ul><p><strong>Word specialist in kwetsbare ouderenzorg </strong></p><p>Deze opleiding Kwetsbare ouderen in de huisartsenzorg maakt je tot een expert in het herkennen en begeleiden van kwetsbare ouderen binnen de huisartspraktijk. Je ontwikkelt vaardigheden om geriatrische ziektebeelden te identificeren en adaptieve opgaven bij chronisch zieke ouderen te herkennen. Het efficiënte opleidingsprogramma combineert inhoudelijke verdieping met directe praktijktoepassing door ervaren docenten uit de beroepspraktijk.</p><p><strong>Verbeter de zorg en kwaliteit van leven van kwetsbare ouderen</strong></p><p>Na deze opleiding ben je in staat de complexe zorgvragen van kwetsbare ouderen integraal en persoonsgericht aan te pakken. Je combineert kennis van somatische, psychosociale en behandelmatige aspecten, waardoor je de kwaliteit van zorg en het welzijn van ouderen zichtbaar verbetert in de huisartsenpraktijk.</p><p><strong>POH-ouderen in de huisartsenzorg</strong></p><p>Deze opleiding bereidt POH en PVK voor op protocoloverstijgende taken in de ouderenzorg. Je ontwikkelt expertise om persoonsgerichte, integrale zorg te bieden en zelfstandig aan de slag te gaan als POH-ouderen in de huisartsenzorg. Zo vergroot je je professionaliteit en impact op de zorg voor deze groeiende doelgroep.</p>]]></DescriptionLong>
+        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Kwetsbare ouderen in de huisartsenzorg je op</strong></p><ul><li>Je herkent kwetsbare ouderen en brengt verschillende ziektebeelden vanuit diverse perspectieven effectief in kaart.</li><li>Je analyseert draagkracht en draaglast van mantelzorg en optimaliseert de zorg voor chronisch zieke ouderen.</li><li>Je herkent signalen van ouderenmishandeling en ontwikkelt handelingsalternatieven door kritische zelfreflectie.</li></ul><p><strong>Word specialist in kwetsbare ouderenzorg </strong></p><p>Deze opleiding Kwetsbare ouderen in de huisartsenzorg maakt je tot een expert in het herkennen en begeleiden van kwetsbare ouderen binnen de huisartspraktijk. Je ontwikkelt vaardigheden om geriatrische ziektebeelden te identificeren en adaptieve opgaven bij chronisch zieke ouderen te herkennen. Het efficiënte opleidingsprogramma combineert inhoudelijke verdieping met directe praktijktoepassing door ervaren docenten uit de beroepspraktijk.</p><p><strong>Verbeter de zorg en kwaliteit van leven van kwetsbare ouderen</strong></p><p>Na deze opleiding ben je in staat de complexe zorgvragen van kwetsbare ouderen integraal en persoonsgericht aan te pakken. Je combineert kennis van somatische, psychosociale en behandelmatige aspecten, waardoor je de zorg in de huisartsenpraktijk beter afstemt op wat kwetsbare ouderen nodig hebben.</p><p><strong>POH-ouderen in de huisartsenzorg</strong></p><p>Deze opleiding bereidt POH en PVK voor op protocoloverstijgende taken in de ouderenzorg. Je ontwikkelt expertise om persoonsgerichte, integrale zorg te bieden. Zo vergroot je je professionaliteit en impact op de zorg voor deze groeiende doelgroep. Heb je ook de POH-opleiding afgerond, dan mag je je POH-ouderen noemen. </p>]]></DescriptionLong>
         <TargetAudience><![CDATA[<p>Deze opleiding is voor praktijkondersteuners, praktijkverpleegkundigen en wijkverpleegkundigen met een afgeronde hbo-opleiding of POH-opleiding die hun kennis van de zorg voor kwetsbare ouderen willen verdiepen. Ook professionals met een specialistische rol in de gehandicaptenzorg kunnen deelnemen. Tijdens de opleiding werk je minimaal 16 uur per week in een huisartsenpraktijk of de ouderenzorg, zodat je het geleerde direct toepast in de praktijk.</p>]]></TargetAudience>
         <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Dit geflexibiliseerde programma wordt aangeboden op basis van sociaal leren met interactieve en praktijkgerichte leermiddelen. Elke lesbijeenkomst start met een korte inhoudelijke inleiding, direct gevolgd door een praktijktoepassing met docenten uit de beroepspraktijk. Jouw eigen praktijkervaring en die van andere deelnemers worden volledig geïntegreerd in het programma. Het vergroten van je persoonlijke effectiviteit en het verbeteren van communicatievaardigheden lopen als rode draad door de opleiding. Deze aanpak zorgt ervoor dat je de opgedane kennis direct kunt toepassen in je dagelijkse werkpraktijk met kwetsbare ouderen.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2277">brochure</a>.</p><p><strong>Tijdsinvestering</strong></p><p>Deze opleiding Kwetsbare ouderen in de huisartsenzorg is compact en efficiënt opgezet met 11 bijeenkomsten die perfect passen in jouw werkschema. Elke bijeenkomst duurt van 14.00 tot 17.00 en van 18.00 tot 21.00 uur, waarbij de lesdag afhankelijk is van jouw startdatum. Naast deze contactmomenten werk je aan praktijkgerichte leeractiviteiten die direct aansluiten bij jouw dagelijkse werkpraktijk. Je investeert gemiddeld 8 uur per week in zelfstudie en voorbereiding, exclusief de bijeenkomsten. Dit maakt de opleiding goed combineerbaar met jouw werkzaamheden van minimaal 16 uur per week. De leeractiviteiten zijn zo opgezet dat je direct kunt toepassen wat je leert in jouw zorgverlening aan kwetsbare ouderen. Het compacte format zorgt ervoor dat je snel resultaat ziet in je professionele ontwikkeling zonder dat dit ten koste gaat van je werk-privé balans.</p>]]></CourseFormat>
         <CertValue><![CDATA[<p>Na het succesvol afronden van deze opleiding ontvang je een erkend certificaat Kwetsbare ouderen in de huisartsenzorg dat jouw specialistische expertise bevestigt. Dit certificaat levert waardevolle accreditatiepunten op bij de NVvPO en de V&amp;VN, wat bijdraagt aan je professionele ontwikkeling en registratie. Het certificaat toont aan dat je bekwaam bent in het herkennen en begeleiden van kwetsbare ouderen binnen de huisartspraktijk. Je kunt deze kwalificatie direct inzetten voor carrièreontwikkeling en specialisatie in de ouderenzorg. Het diploma opent nieuwe mogelijkheden binnen de eerstelijnszorg en versterkt jouw positie als expert in geriatrische zorgverlening.</p><p>Als je vooraf ook de opleiding POH hebt afgerond mag je je POH Ouderen noemen. </p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2277">brochure</a>.</p>]]></CertValue>
@@ -16299,8 +16468,8 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         <Language>nl</Language>
         <Duration>160</Duration>
         <Description><![CDATA[Word specialist in leefstijl en preventie: motiveer tot gedragsverandering, bevorder zelfmanagement en maak impact bij chronische aandoeningen.]]></Description>
-        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Leefstijl je op</strong></p><ul><li>Je beheerst motiverende gespreksvoering en effectieve begeleidingsmethodieken voor leefstijlverandering bij chronische aandoeningen.</li><li>Je ondersteunt zorgvragers bij het vaststellen van gezondheidsdoelen en het realiseren van een gezonde leefstijl door zelfmanagement te bevorderen.</li><li>Je vertaalt kennis naar individuele behandelplannen met leefstijladviezen en evalueert streefdoelen op therapietrouw.</li></ul><p><strong>Ontwikkel expertise in leefstijlbevordering </strong></p><p>Deze opleiding Leefstijl ontwikkelt je tot specialist in preventie, leefstijl- en gezondheidsbevordering binnen de zorgverlening. Je krijgt kennis van relevante NHG-standaarden en leert zorgvragers met chronische aandoeningen zoals astma/COPD, hart- en vaatziekten en chronische nierschade effectief te begeleiden. Het geflexibiliseerde programma laat je leeractiviteiten volgen die direct aansluiten bij jouw werkcontext en opleidingsbehoefte.</p><p><strong>Beïnvloeden en begeleiden</strong></p><p>Je bevordert een gezonde leefstijl door de zorgvrager ondersteunen en te begeleiden in zelfverantwoordelijkheid, zelfredzaamheid en zelfmanagement. Je bent in staat opgedane kennis te vertalen naar een individueel behandelplan inclusief leefstijladviezen. Je bevordert daarbij het zelfmanagement en de therapietrouw van de zorgvrager en bent in staat de streefdoelen te beoordelen en te evalueren. Je hanteert hierbij effectieve gespreks-, beïnvloedings- of begeleidingsmethodieken zoals motiverende gespreksvoering.</p>]]></DescriptionLong>
-        <TargetAudience><![CDATA[<p>Je hebt een afgeronde zorg gerelateerde hbo-opleiding zoals fysiotherapie, ergo therapie diëtiek en verloskunde, of een afgeronde mbo-v en hbo-v opleiding. Wil je jouw kennis en vaardigheden in leefstijl- en gezondheidsbevordering vergroten? Deze opleiding is perfect voor jou. Je hebt minimaal 8 uur per week een werkplek nodig in een huisartsenpraktijk of langdurige zorg.</p>]]></TargetAudience>
+        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Leefstijl je op</strong></p><ul><li>Je beheerst motiverende gespreksvoering en effectieve begeleidingsmethodieken voor leefstijlverandering bij chronische aandoeningen.</li><li>Je ondersteunt zorgvragers bij het vaststellen van gezondheidsdoelen en het realiseren van een gezonde leefstijl door zelfmanagement te bevorderen.</li><li>Je vertaalt kennis naar individuele behandelplannen met leefstijladviezen en evalueert streefdoelen op therapietrouw.</li></ul><p><strong>Ontwikkel expertise in leefstijlbevordering </strong></p><p>Deze opleiding Leefstijl ontwikkelt je tot specialist in preventie, leefstijl- en gezondheidsbevordering binnen de zorgverlening. Je krijgt kennis van relevante NHG-standaarden en leert zorgvragers met chronische aandoeningen zoals astma/COPD, hart- en vaatziekten en chronische nierschade effectief te begeleiden. Het geflexibiliseerde programma laat je leeractiviteiten volgen die direct aansluiten bij jouw werkcontext en opleidingsbehoefte.</p><p><strong>Beïnvloeden en begeleiden</strong></p><p>Je bevordert een gezonde leefstijl door de zorgvrager te ondersteunen en te begeleiden in zelfverantwoordelijkheid, zelfredzaamheid en zelfmanagement. Je bent in staat opgedane kennis te vertalen naar een individueel behandelplan inclusief leefstijladviezen. Je bevordert daarbij het zelfmanagement en de therapietrouw van de zorgvrager en bent in staat de streefdoelen te beoordelen en te evalueren. Je hanteert hierbij effectieve gespreks-, beïnvloedings- of begeleidingsmethodieken zoals motiverende gespreksvoering.</p>]]></DescriptionLong>
+        <TargetAudience><![CDATA[<p>Je hebt een afgeronde zorggerelateerde hbo-opleiding zoals fysiotherapie, ergo therapie diëtiek en verloskunde, of een afgeronde mbo-v en hbo-v opleiding. Wil je jouw kennis en vaardigheden in leefstijl- en gezondheidsbevordering vergroten? Deze opleiding is perfect voor jou. Je hebt minimaal 8 uur per week een werkplek nodig in een huisartsenpraktijk of langdurige zorg.</p>]]></TargetAudience>
         <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Dit geflexibiliseerde opleidingstraject laat je leeractiviteiten volgen die direct aansluiten bij jouw werkcontext en opleidingsbehoefte. Het programma wordt aangeboden op basis van sociaal leren met interactieve en praktijkgerichte leermiddelen. Je werkt in leerteams aan leeractiviteiten, deels onder begeleiding van een docent uit de beroepspraktijk. Wekelijks wissel je tussen bijeenkomsten met een docent en zelfstandig teamwerk. Binnen je leerteam bespreek je opdrachten, geef je elkaar feedback en zoek je samen naar oplossingen voor praktijkvraagstukken. Jouw eigen praktijkervaring en die van andere deelnemers worden volledig geïntegreerd in het programma. Het vergroten van persoonlijke effectiviteit en communicatieve vaardigheden lopen als rode draad door de opleiding. Je werkt toe naar een praktijkgericht eindproduct per opleiding. De opleiding wordt afgesloten met een eindtoets: een integrale beroepsprestatie.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2279">brochure</a>.</p><p><strong>Tijdsinvestering</strong></p><p>Deze opleiding Leefstijl is slim ingericht om perfect te combineren met jouw werkschema. Je volgt wekelijkse bijeenkomsten in de middag en avond van 14:00 tot 21:00 uur met een pauze van 17:00 tot 18:00 uur. De startdag van je opleiding wordt jouw vaste lesdag, zodat je dit goed kunt inplannen naast je werk. De ene week werk je met een ervaren docent uit de praktijk, de andere week met jouw leerteam en/of zelfstandig. Zowel individueel als met je leerteam werk je toe naar een praktijkgericht eindproduct per opleiding. De gemiddelde studiebelasting bedraagt ongeveer 10 uur per week naast de bijeenkomsten en je werkplek. Het programma sluit naadloos aan bij jouw stage- of opleidingsplek, waardoor je direct kunt toepassen wat je leert. Deze opzet maakt de opleiding goed combineerbaar met jouw werkzaamheden van minimaal 8 uur per week in de zorgverlening.</p>]]></CourseFormat>
         <CertValue><![CDATA[<p>Na het succesvol afronden van deze opleiding Leefstijl ontvang je een erkend certificaat dat jouw expertise in preventie, leefstijl- en gezondheidsbevordering bevestigt. Dit certificaat opent de deur naar vervolgopleidingen zoals <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkondersteuner-de-huisartsenzorg-poh">Praktijkondersteuner in de huisartsenzorg</a> of <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkverpleegkundige-de-huisartsenzorg-pvk">Praktijkverpleegkundige in de huisartsenzorg</a>. Het certificaat toont aan dat je bekwaam bent in motiverende gespreksvoering en het begeleiden van zorgvragers met chronische aandoeningen naar een gezondere leefstijl. Je kunt deze kwalificatie direct inzetten voor carrièreontwikkeling binnen de huisartsenpraktijk, het verpleeghuis of de gehandicaptenzorg. Het certificaat versterkt jouw positie als specialist in leefstijlbevordering en zelfmanagement van patiënten.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2279">brochure</a>.</p>]]></CertValue>
         <Level>HBO</Level>
@@ -20190,9 +20359,9 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         <Duration>72</Duration>
         <Description><![CDATA[Ontwikkel je vaardigheden voor laagdrempelige psychosociale hulp en voorkom escalatie bij kinderen en jongeren met psychische klachten.]]></Description>
         <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Psychosociale begeleiding kind en jeugd je op</strong></p><ul><li>Je beheerst de juiste gesprekstechnieken voor systeemgesprekken met jeugdigen en hun ouders.</li><li>Je herkent zwaardere psychiatrische problematiek en voorkomt escalatie en chroniciteit door tijdige interventie.</li><li>Je kent de actuele wetgeving op het gebied van jeugdzorg en kunt professioneel doorverwijzen naar specialistische hulp.</li></ul><p><strong>Begeleiding kind en jeugd opleiding met directe praktijkwaarde</strong></p><p>Na afronding ben je in staat om kinderen en jongeren met psychosociale problemen effectief te begeleiden volgens de laatste richtlijnen. Je leert theoretische kennis en praktische vaardigheden die je meteen kunt inzetten in je werk- of stageplek. Deze opleiding vormt een perfecte aanvulling op de POH-GGZ opleiding voor professionals die zich willen specialiseren in jeugdhulpverlening binnen de gezondheidszorg.</p><p><strong>Online opleiding die je expertise in jeugdhulpverlening versterkt</strong></p><p>Deze praktijkgerichte module van 3 maanden bouwt voort op je bestaande kennis en ervaring in de zorg. Via 7 interactieve online bijeenkomsten van 18.00-21.00 uur ontwikkel je concrete vaardigheden voor psychosociale begeleiding van kinderen en jongeren. Deskundige docenten met ervaring in de jeugdpsychiatrie begeleiden je bij het oefenen van systeemgesprekken door middel van simulatie, zodat je direct toepast wat je leert.</p><p><strong>Psychosociale begeleiding opleiding voor verschillende zorgcontexten</strong></p><p>Of je nu werkzaam bent in de huisartsenpraktijk, het onderwijs of de jeugdhulpverlening - deze module sluit aan bij jouw werkcontext. Met een gemiddelde studiebelasting van slechts 2 uur per week naast de bijeenkomsten, combineer je gemakkelijk leren met je drukke werkschema. Het certificaat levert punten op voor de kwaliteitsregisters van SKJ, V&amp;VN en LV-POH GGZ.</p>]]></DescriptionLong>
-        <TargetAudience><![CDATA[<p>Deze module is bestemd voor zorgprofessionals met een afgeronde mbo- of hbo-opleiding in zorg en welzijn die werkzaam zijn in de gezondheidszorg, het onderwijs of de jeugdhulpverlening. Je hebt hbo-werk- en denkniveau en ervaring met psychosociale of psychiatrische problematiek. Volg eventueel eerst de module Psychiatrische Problemen Identificeren om een goede basis te hebben voor deze module.</p>]]></TargetAudience>
+        <TargetAudience><![CDATA[<p>Deze module is bestemd voor zorgprofessionals met een afgeronde mbo- of hbo-opleiding in zorg en welzijn die werkzaam zijn in de gezondheidszorg, het onderwijs of de jeugdhulpverlening. Je hebt hbo-werk- en denkniveau en ervaring met psychosociale of psychiatrische problematiek. Volg eventueel eerst de module <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/psychiatrische-zorg/psychiatrische-problemen-identificeren">Psychiatrische Problemen Identificeren</a> om een goede basis te hebben voor deze module.</p>]]></TargetAudience>
         <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Deze online module combineert interactieve en praktijkgerichte werk- en lesvormen voor optimaal leerresultaat. Je ontwikkelt theoretische kennis en praktische vaardigheden volgens de laatste richtlijnen in de jeugdhulpverlening. Een belangrijk onderdeel is het oefenen van systeemgesprekken door middel van simulatie, waarbij je direct toepast wat je leert. Ondanks de volledig online opzet blijven de lessen interactief en praktijkgericht. De docenten uit de praktijk hebben ervaring in de geestelijke gezondheidszorg en jeugdpsychiatrie, waardoor je leert van echte experts. Door de flexibele online vorm combineer je gemakkelijk studeren met je drukke werkschema. </p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2413">brochure</a>.</p><p>Ook een <a href="https://habeoplus.nl/incompany">incompany variant</a> behoort tot de mogelijkheden.</p><p><strong>Tijdsinvestering</strong></p><p>Deze compacte online module duurt ongeveer 3 maanden en bestaat uit 7 bijeenkomsten die 's avonds van 18.00 tot 21.00 uur plaatsvinden. Perfect na werktijd, zodat je gemakkelijk kunt deelnemen zonder je dagschema aan te passen. Tussen de bijeenkomsten investeer je gemiddeld slechts 2 uur per week in zelfstudie, waardoor je de opleiding moeiteloos combineert met je werk- of stageplek. Tijdens de opleiding heb je een relevante werkplek nodig waar je psychosociale hulpverlening kan bieden aan kinderen en jongeren. De interactieve online lessen zorgen ervoor dat je direct kunt toepassen wat je leert in je eigen praktijk. Door de efficiënte opzet van deze module bouw je in korte tijd waardevolle expertise op die je meteen inzet voor betere begeleiding van kinderen en jongeren met psychosociale problemen.</p>]]></CourseFormat>
-        <CertValue><![CDATA[<p>Na succesvol afronden van deze module ontvang je het Postbachelor certificaat Psychosociale begeleiding kind en jeugd, waarmee je aantoonbaar beschikt over de expertise om kinderen en jongeren professioneel te begeleiden bij psychosociale problemen. Het certificaat levert waardevolle punten op voor de kwaliteitsregisters van SKJ, V&amp;VN en LV-POH GGZ, waardoor je je professionele status versterkt. Deze kwalificatie opent de deur naar vervolgopleidingen zoals <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkondersteuner-huisartsenzorg-ggz-poh-ggz">POH-GGZ</a>, <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/jeugdgezondheidszorg/verpleegkundige-mg-profiel">Jeugdverpleegkundige</a> of Bedrijfskundig zorgmanagement. Met deze expertise kun je doorgroeien naar specialistische functies binnen de eerstelijns gezondheidszorg, jeugdhulpverlening of het onderwijs. Het certificaat toont aan dat je bekwaam bent in systeemgesprekken en het herkennen van zwaardere psychiatrische problematiek bij de jeugd.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2413">brochure</a>.</p>]]></CertValue>
+        <CertValue><![CDATA[<p>Na succesvol afronden van deze module ontvang je het postbachelor certificaat Psychosociale begeleiding kind en jeugd, waarmee je aantoonbaar beschikt over de expertise om kinderen en jongeren professioneel te begeleiden bij psychosociale problemen. Het certificaat levert waardevolle punten op voor de kwaliteitsregisters van SKJ, V&amp;VN en LV-POH GGZ, waardoor je je professionele status versterkt. Deze kwalificatie opent de deur naar vervolgopleidingen zoals <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/huisartsenzorg/praktijkondersteuner-huisartsenzorg-ggz-poh-ggz">POH-GGZ</a>, <a href="https://habeoplus.nl/opleidingen/verpleegkunde-welzijn/jeugdgezondheidszorg/verpleegkundige-mg-profiel">Jeugdverpleegkundige</a> of <a href="https://habeoplus.nl/opleidingen/management-bedrijfskunde/bedrijfskunde/bedrijfskundig-zorgmanagement">Bedrijfskundig zorgmanagement</a>. Met deze expertise kun je doorgroeien naar specialistische functies binnen de eerstelijns gezondheidszorg, jeugdhulpverlening of het onderwijs. Het certificaat toont aan dat je bekwaam bent in systeemgesprekken en het herkennen van zwaardere psychiatrische problematiek bij de jeugd.</p><p>Ontdek meer in de <a href="https://habeoplus.nl/brochure-download?brochure-node-ids=2413">brochure</a>.</p>]]></CertValue>
         <Level>HBO</Level>
         <PriceBase>
             <Price from="2026-01-01">
@@ -20421,6 +20590,15 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
                     <Session StartDateTime="2027-03-31T09:00:00" EndDateTime="2027-04-14T17:00:00" />
                 </Sessions>
             </Class>
+            <Class>
+                <Code>2416-8BVIT01007</Code>
+                <Location>Breda</Location>
+                <DiscontinuedFrom>2027-09-27</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-09-27T09:00:00" EndDateTime="2027-10-11T17:00:00" />
+                </Sessions>
+            </Class>
         </Classes>
     </CourseTemplate>
     <CourseTemplate>
@@ -20501,6 +20679,15 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
                     <Session StartDateTime="2027-05-12T09:00:00" EndDateTime="2027-05-19T17:00:00" />
                 </Sessions>
             </Class>
+            <Class>
+                <Code>2418-8BARB01007</Code>
+                <Location>Breda</Location>
+                <DiscontinuedFrom>2027-11-01</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-11-01T09:00:00" EndDateTime="2027-11-15T17:00:00" />
+                </Sessions>
+            </Class>
         </Classes>
     </CourseTemplate>
     <CourseTemplate>
@@ -20579,6 +20766,15 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
                     <Session StartDateTime="2027-06-02T09:00:00" EndDateTime="2027-06-16T17:00:00" />
+                </Sessions>
+            </Class>
+            <Class>
+                <Code>2420-8BTOE01007</Code>
+                <Location>Breda</Location>
+                <DiscontinuedFrom>2027-11-29</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-11-29T09:00:00" EndDateTime="2027-12-13T17:00:00" />
                 </Sessions>
             </Class>
         </Classes>
@@ -20668,6 +20864,15 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
                     <Session StartDateTime="2027-03-15T09:00:00" EndDateTime="2028-11-27T17:00:00" />
+                </Sessions>
+            </Class>
+            <Class>
+                <Code>2429-2BSPV01035</Code>
+                <Location>Roermond</Location>
+                <DiscontinuedFrom>2027-04-16</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-04-16T09:00:00" EndDateTime="2028-12-08T17:00:00" />
                 </Sessions>
             </Class>
             <Class>
@@ -21496,6 +21701,15 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
                     <Session StartDateTime="2027-01-14T09:00:00" EndDateTime="2027-09-28T17:00:00" />
+                </Sessions>
+            </Class>
+            <Class>
+                <Code>2443-6FVVL01010</Code>
+                <Location>Breda</Location>
+                <DiscontinuedFrom>2027-04-05</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-04-05T09:00:00" EndDateTime="2027-09-28T17:00:00" />
                 </Sessions>
             </Class>
         </Classes>
@@ -22720,6 +22934,86 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         </Classes>
     </CourseTemplate>
     <CourseTemplate>
+        <Code>2780</Code>
+        <Title>Cybersecurity voor OT systemen - Mens &amp; Organisatie</Title>
+        <Language>nl</Language>
+        <Duration>120</Duration>
+        <Description><![CDATA[Leer cybersecurity beleid voor OT systemen (Operationele Technologie) ontwikkelen, risico’s beheersen en wetgeving toepassen.]]></Description>
+        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Cybersecurity voor OT systemen – Mens &amp; Organisatie je op</strong></p><ul><li>Je kunt effectief beleid beoordelen op basis van in kaart gebrachte risico’s en dit toepassen op het gebied van OT-cybersecurity.</li><li>Je bent op de hoogte van relevante wet- en regelgeving en kan dit meenemen in je plannen.</li><li>Je staat stevig in je schoenen als het gaat om governance, compliance en business continuity. </li></ul><p><strong>Post-mbo opleiding cybersecurity voor OT voor professionals </strong></p><p>OT-systemen (Operationele Technologie) vormen de ruggengraat van kritieke infrastructuur, zoals ziekenhuizen, fabrieken en energienetwerken. Maar zonder sterk beleid en effectief risicomanagement blijven deze systemen kwetsbaar. In deze opleiding leer je hoe je beleid ontwikkelt, risico’s analyseert en incidenten beheerst binnen technische omgevingen. Je leert niet alleen theorie, maar past alles direct toe in je eigen werkomgeving. Zo draag je meteen bij aan een veiligere en compliantere organisatie. Wil je meer weten over cybersecurity voor OT-systemen? Lees dan onze <a href="https://habeoplus.nl/blog/wat-je-moet-weten-over-cybersecurity-voor-ot-systemen-en-wat-jij-ermee-kunt">inhoudelijke blog</a> hierover.</p><p>De opleiding is opgesteld in samenwerking met <a href="https://www.croonwolterendros.nl/expertises/cybersecurity-voor-ot-cs2">CS2 (specialistisch label van Croonwolter&amp;dros)</a>. Door de samenwerking is de opleiding gebaseerd op de praktijk die professionals in dit vakgebied dagelijks tegenkomen. De opleiding is daardoor direct toepasbaar in je werkzaamheden.</p><p><strong>Up-to-date in cybersecuritywetgeving met een opleiding </strong></p><p>Met de komst van nieuwe wetgeving, zoals NIS2 en de Cyber Resilience Act, is kennis van de laatste regels essentieel. Tijdens deze opleiding verdiep je je in deze wet- en regelgeving en leer je hoe je deze praktisch<strong> </strong>toepast in je werk. Of het nu gaat om compliance, governance of incident response: je weet precies hoe je jouw organisatie toekomstbestendig maakt. </p><p><strong>Een stap richting een strategische rol als Cybersecurityspecialist in OT </strong></p><p>Met deze opleiding zet je een flinke stap naar een rol als cybersecurity-specialist op strategisch niveau in de OT-wereld. Je verdiept je in wet- en regelgeving, governance en risicomanagement, zodat je na afronding een waardevolle bijdrage kunt leveren aan de veiligheid en continuïteit van OT-systemen. Je wordt de schakel tussen techniek, beleid en organisatie. </p><p>Na het behalen van je diploma kun je je kennis verder uitbreiden met de opleiding <a href="https://habeoplus.nl/opleidingen/techniek-bouw/cybersecurity/cybersecurity-voor-ot-systemen-techniek">Cybersecurity voor OT-systemen – Techniek</a>. </p>]]></DescriptionLong>
+        <TargetAudience><![CDATA[<p>Je hebt een afgeronde mbo-opleiding niveau 4 met affiniteit voor techniek. Je wilt meer bereiken op het gebied van beleid en organisatie binnen technische omgevingen. Beleid en risicomanagement vind je interessant en vooral op het gebied van OT systemen en cybersecurity. </p>]]></TargetAudience>
+        <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Tijdens deze opleiding volg je actieve fysieke lessen en werk je aan verschillende opdrachten die uit de praktijk komen. Je leert niet alleen van ervaren docenten, maar ook van medestudenten tijdens de interactieve bijeenkomsten. Als deeltijdopleiding pas je de opgedane kennis direct toe in je dagelijkse werkomgeving. </p><p><strong>Tijdsinvestering</strong></p><p>Deze opleiding duurt 20 weken en bestaat uit 2 modules van elk 10 weken. Je hebt maximaal 5 fysieke bijeenkomsten van 6 uur per module. Naast de bijeenkomsten plan je 6 uur zelfstudie per bijeenkomst in. De benodigde studietijd hangt af van je leervermogen, opleidingsachtergrond, ervaring en ambitie. </p><p>Door de flexibele opzet kun je de opleiding goed combineren met je werk. Als deeltijdopleiding leer je niet alleen tijdens de lessen, maar pas je de kennis ook direct toe in je dagelijkse praktijk. </p>]]></CourseFormat>
+        <CertValue><![CDATA[<p>Na het succesvol afronden van je opleiding ontvang je het post mbo diploma Cybersecurity voor OT systemen – Mens &amp; Organisatie. Je kunt hiermee aantonen dat je weet hoe je beleid kunt maken op het gebied van OT cybersecurity. </p><p>En ben je op zoek naar verdere verbreding en verdieping van je kennis op dit vlak? Dan kun je doorstromen naar de opleiding <a href="https://habeoplus.nl/opleidingen/techniek-bouw/cybersecurity/cybersecurity-voor-ot-systemen-techniek">Cybersecurity voor OT systemen – Techniek</a>. </p>]]></CertValue>
+        <Level>MBO</Level>
+        <PriceBase>
+            <Price from="2026-01-01">
+                <Base>4500,00</Base>
+                <Vat>945,00</Vat>
+                <VatFree>5445,00</VatFree>
+            </Price>
+        </PriceBase>
+        <PriceEnrol>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceEnrol>
+        <PriceMaterialLow>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceMaterialLow>
+        <PriceMaterialHigh>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceMaterialHigh>
+        <PriceArrFacLow>
+            <Price from="2026-01-01">
+                <Base>600,00</Base>
+                <Vat>54,00</Vat>
+                <VatFree>654,00</VatFree>
+            </Price>
+        </PriceArrFacLow>
+        <PriceArrFacHigh>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceArrFacHigh>
+        <PriceExam>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceExam>
+        <PriceOvernight>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceOvernight>
+        <Delivery>instructor-led</Delivery>
+        <Classes>
+            <Class>
+                <Code>2780-6DCOM01004</Code>
+                <Location>Breda</Location>
+                <DiscontinuedFrom>2027-03-22</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-03-22T09:00:00" EndDateTime="2027-07-05T17:00:00" />
+                </Sessions>
+            </Class>
+        </Classes>
+    </CourseTemplate>
+    <CourseTemplate>
         <Code>2782</Code>
         <Title>PE Brandveiligheid en bestrijding voor de risicomanager</Title>
         <Language>nl</Language>
@@ -22822,6 +23116,86 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
                     <Session StartDateTime="2027-11-25T09:00:00" EndDateTime="2027-11-25T17:00:00" />
+                </Sessions>
+            </Class>
+        </Classes>
+    </CourseTemplate>
+    <CourseTemplate>
+        <Code>2784</Code>
+        <Title>PE NDA &amp; LoI</Title>
+        <Language>nl</Language>
+        <Duration>6</Duration>
+        <Description><![CDATA[Leer hoe je een Letter of Intent effectief opstelt en inzet, zodat je transacties beter stuurt en juridische valkuilen voorkomt.]]></Description>
+        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding PE NDA &amp; LoI je op</strong></p><ul><li>Na afloop van de cursus ben je je bewust van de achtergrond van alle relevante aspecten van een LoI </li><li>Je kunt een LoI voor je klant optimaal plooien en beargumenteren waarom bepaalde zaken aan een LoI toegevoegd of gewijzigd moeten worden </li><li>Je kunt een concept LoI beoordelen</li></ul><p>Een LoI kent meerdere verschijningsvormen zoals een memorandum of understanding, non-binding offer, term sheet en een heads of terms. Wat regelen deze documenten eigenlijk en zijn ze juridisch bindend? Begint de overname dan of is hij dan feitelijk al gedaan?</p>]]></DescriptionLong>
+        <TargetAudience><![CDATA[<p>Je bent werkzaam als fusie- en overnamespecialist, intermediair, relatiebeheerder, financieel (bedrijfs)adviseur, accountant, financieel planner, controller, waarderingsdeskundige/valuator of belastingadviseur en je houdt je bezig met bedrijfsadvisering en waarderingsvraagstukken.</p>]]></TargetAudience>
+        <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Je volgt een interactieve bijeenkomst van 6 uur. Tijdens de bijeenkomst is er veel ruimte voor het stellen van vragen.</p><p><strong>Tijdsinvestering</strong></p><p>De PE NDA &amp; LoI is een bijeenkomst van 1 dag. Je kunt deelnemen van 09:30 tot 16:30 uur, 10:00 tot 17:00 uur of 13:30 tot 20:30 uur. Voor de exacte tijden verwijzen wij je naar het rooster, dat je kunt opvragen bij de opleidingsmanager. De voorbereidingstijd bedraagt 1 tot 2 uur. </p>]]></CourseFormat>
+        <CertValue><![CDATA[<p>Na het succesvol afronden van deze PE ontvang je een bewijs van deelname. Ben je geregistreerd in het RAB-register? Dan vermelden wij jouw PE-activiteit in het register.</p>]]></CertValue>
+        <Level>HBO</Level>
+        <PriceBase>
+            <Price from="2026-01-01">
+                <Base>645,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>645,00</VatFree>
+            </Price>
+        </PriceBase>
+        <PriceEnrol>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceEnrol>
+        <PriceMaterialLow>
+            <Price from="2026-01-01">
+                <Base>25,00</Base>
+                <Vat>2,25</Vat>
+                <VatFree>27,25</VatFree>
+            </Price>
+        </PriceMaterialLow>
+        <PriceMaterialHigh>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceMaterialHigh>
+        <PriceArrFacLow>
+            <Price from="2026-01-01">
+                <Base>35,00</Base>
+                <Vat>3,15</Vat>
+                <VatFree>38,15</VatFree>
+            </Price>
+        </PriceArrFacLow>
+        <PriceArrFacHigh>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceArrFacHigh>
+        <PriceExam>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceExam>
+        <PriceOvernight>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceOvernight>
+        <Delivery>instructor-led</Delivery>
+        <Classes>
+            <Class>
+                <Code>2784-8ENDA01003</Code>
+                <Location>Nijkerk</Location>
+                <DiscontinuedFrom>2027-12-01</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-12-01T09:00:00" EndDateTime="2027-12-01T17:00:00" />
                 </Sessions>
             </Class>
         </Classes>
@@ -23163,15 +23537,6 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         <Delivery>instructor-led</Delivery>
         <Classes>
             <Class>
-                <Code>3192-8AMAI02005</Code>
-                <Location>Utrecht</Location>
-                <DiscontinuedFrom>2026-12-11</DiscontinuedFrom>
-                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
-                <Sessions>
-                    <Session StartDateTime="2026-12-11T09:00:00" EndDateTime="2026-12-11T17:00:00" />
-                </Sessions>
-            </Class>
-            <Class>
                 <Code>3192-8AMAI02006</Code>
                 <Location>Arnhem</Location>
                 <DiscontinuedFrom>2027-03-24</DiscontinuedFrom>
@@ -23285,6 +23650,95 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
                     <Session StartDateTime="2027-02-04T09:00:00" EndDateTime="2027-07-07T17:00:00" />
+                </Sessions>
+            </Class>
+        </Classes>
+    </CourseTemplate>
+    <CourseTemplate>
+        <Code>3217</Code>
+        <Title>Cybersecurity voor OT-systemen - Techniek</Title>
+        <Language>nl</Language>
+        <Duration>120</Duration>
+        <Description><![CDATA[Leer OT-systemen technisch beveiligen, kwetsbaarheden analyseren en bijdragen aan de digitale veiligheid van vitale infrastructuur.]]></Description>
+        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Cybersecurity voor OT systemen – Techniek je op </strong></p><ul><li>Je weet hoe je OT-systemen technisch beveiligt volgens de nieuwste normen en wetgeving en hebt kennis van actuele security frameworks zoals IEC 62443 en NIS2.</li><li>Je kunt netwerken en systemen analyseren op kwetsbaarheden en deze actief aanpakken.</li><li>Je draagt bij aan de digitale veiligheid van vitale installaties in bijvoorbeeld de industrie, zorg of infrastructuur. </li></ul><p><strong>Post-mbo opleiding cybersecurity voor OT voor technici </strong></p><p>Operationele Technologie (OT) vormt het kloppende hart van onze kritieke infrastructuur, van fabrieken en ziekenhuizen tot slimme gebouwen. Maar deze systemen staan steeds vaker bloot aan digitale dreigingen. In deze opleiding leer je hoe je OT-systemen technisch<strong> </strong>beveiligt volgens de nieuwste normen en wetgeving. Je verdiept je in netwerken, systeemontwerp en beveiligingsmaatregelen, en leert kwetsbaarheden niet alleen te herkennen, maar ook direct<strong> </strong>op<strong> </strong>te<strong> </strong>lossen. Zo draag je meteen bij aan de cyberweerbaarheid van vitale installaties. Wil je inhoudelijk meer weten over cybersecurity voor OT-systemen? Lees dan <a href="https://habeoplus.nl/blog/wat-je-moet-weten-over-cybersecurity-voor-ot-systemen-en-wat-jij-ermee-kunt">onze blog</a>.</p><p><strong>Praktijkgerichte opleiding in Operationele Technologie </strong></p><p>In deze praktijkgerichte opleiding leer je hoe je OT-systemen van binnen en van buiten beschermt. Je verdiept je in netwerken, systeemontwerp, beveiligingsmaatregelen en leert hoe je kwetsbaarheden ontdekt én oplost. Je werkt met actuele normeringen en krijgt direct toepasbare skills waarmee je bijdraagt aan de cyberweerbaarheid van vitale installaties. Jij wordt dé specialist op het snijvlak van techniek en cybersecurity? Omdat je werken en leren combineert bouw je aan een toekomst waarin OT-systemen veilig blijven draaien, dankzij jouw kennis en inzet. </p><p>De opleiding is opgesteld in samenwerking met <a href="https://www.croonwolterendros.nl/expertises/cybersecurity-voor-ot-cs2">CS2 (specialistisch label van Croonwolter&amp;dros)</a>. Door de samenwerking is de opleiding gebaseerd op de praktijk die professionals in dit vakgebied dagelijks tegenkomen. De opleiding is daardoor direct toepasbaar in je werkzaamheden.</p><p><strong>Een stap richting een strategische rol als Cybersecurity specialist in OT </strong></p><p>Deze opleiding bereid je voor op een specialistische<strong> </strong>rol op het snijvlak van techniek en cybersecurity. Na afronding kun je direct meedraaien in projecten rondom OT-cybersecurity en bijdragen aan de beveiliging van vitale infrastructuur. Wil je je kennis verder verbreden? Dan kun je doorstromen naar de <a href="https://habeoplus.nl/opleidingen/techniek-bouw/cybersecurity/cybersecurity-voor-ot-systemen-mens-organisatie">opleiding Cybersecurity<strong> </strong>voor<strong> </strong>OT<strong>-</strong>systemen<strong> </strong>– Mens &amp;<strong> </strong>Organisatie</a>. </p>]]></DescriptionLong>
+        <TargetAudience><![CDATA[<p>Je hebt een afgeronde mbo-opleiding niveau 4 in een technische richting en bent werkzaam in de installatiebranche of technische sector. Je wilt je ontwikkelen op het gebied van cybersecurity van OT-systemen in diverse sectoren zoals industrie, zorg en kritieke infrastructuur. </p>]]></TargetAudience>
+        <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Tijdens deze opleiding volg je actieve fysieke lessen en werk je aan verschillende opdrachten die uit de praktijk komen. Je leert niet alleen van ervaren docenten, maar ook van medestudenten tijdens de interactieve bijeenkomsten. Als deeltijdopleiding pas je de opgedane kennis direct toe in je dagelijkse werkomgeving. </p><p><strong>Tijdsinvestering</strong></p><p>Deze opleiding duurt 20 weken en bestaat uit 2 modules van elk 10 weken. Je hebt maximaal 5 fysieke bijeenkomsten van 6 uur per module. Naast de bijeenkomsten plan je 6 uur zelfstudie per bijeenkomst in. De benodigde studietijd hangt af van je leervermogen, opleidingsachtergrond, ervaring en ambitie. </p><p>Door de flexibele opzet kun je de opleiding goed combineren met je werk. Als deeltijdopleiding leer je niet alleen tijdens de lessen, maar pas je de kennis ook direct toe in je dagelijkse praktijk. </p>]]></CourseFormat>
+        <CertValue><![CDATA[<p>Na het succesvol afronden van je opleiding ontvang je het post mbo diploma Cybersecurity voor OT systemen – Techniek. Je toont hiermee aan dat je weet hoe je OT-systemen technisch beveiligt volgens de nieuwste normen en wetgeving. </p><p>En ben je op zoek naar verdere verbreding en verdieping van je kennis op dit vlak? Dan kun je doorstromen naar de opleiding <a href="https://habeoplus.nl/opleidingen/techniek-bouw/cybersecurity/cybersecurity-voor-ot-systemen-mens-organisatie">Cybersecurity voor OT systemen – Mens &amp; Organisatie</a>. </p>]]></CertValue>
+        <Level>MBO</Level>
+        <PriceBase>
+            <Price from="2026-01-01">
+                <Base>4500,00</Base>
+                <Vat>945,00</Vat>
+                <VatFree>5445,00</VatFree>
+            </Price>
+        </PriceBase>
+        <PriceEnrol>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceEnrol>
+        <PriceMaterialLow>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceMaterialLow>
+        <PriceMaterialHigh>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceMaterialHigh>
+        <PriceArrFacLow>
+            <Price from="2026-01-01">
+                <Base>600,00</Base>
+                <Vat>54,00</Vat>
+                <VatFree>654,00</VatFree>
+            </Price>
+        </PriceArrFacLow>
+        <PriceArrFacHigh>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceArrFacHigh>
+        <PriceExam>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceExam>
+        <PriceOvernight>
+            <Price from="2026-01-01">
+                <Base>0,00</Base>
+                <Vat>0,00</Vat>
+                <VatFree>0,00</VatFree>
+            </Price>
+        </PriceOvernight>
+        <Delivery>instructor-led</Delivery>
+        <Classes>
+            <Class>
+                <Code>3217-6DCOT01004</Code>
+                <Location>Breda</Location>
+                <DiscontinuedFrom>2027-03-08</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-03-08T09:00:00" EndDateTime="2027-07-05T17:00:00" />
+                </Sessions>
+            </Class>
+            <Class>
+                <Code>3217-6DCOT01005</Code>
+                <Location>Utrecht</Location>
+                <DiscontinuedFrom>2027-03-08</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-03-08T09:00:00" EndDateTime="2027-07-05T17:00:00" />
                 </Sessions>
             </Class>
         </Classes>
@@ -24857,9 +25311,9 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         <Level>Master</Level>
         <PriceBase>
             <Price from="2026-01-01">
-                <Base>0,00</Base>
+                <Base>3950,00</Base>
                 <Vat>0,00</Vat>
-                <VatFree>0,00</VatFree>
+                <VatFree>3950,00</VatFree>
             </Price>
         </PriceBase>
         <PriceEnrol>
@@ -24885,9 +25339,9 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         </PriceMaterialHigh>
         <PriceArrFacLow>
             <Price from="2026-01-01">
-                <Base>0,00</Base>
-                <Vat>0,00</Vat>
-                <VatFree>0,00</VatFree>
+                <Base>365,00</Base>
+                <Vat>32,85</Vat>
+                <VatFree>397,85</VatFree>
             </Price>
         </PriceArrFacLow>
         <PriceArrFacHigh>
@@ -25083,12 +25537,21 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
                 </Sessions>
             </Class>
             <Class>
-                <Code>3455-5BRCC01006</Code>
-                <Location>Eindhoven</Location>
-                <DiscontinuedFrom>2027-04-07</DiscontinuedFrom>
+                <Code>3455-5BRCC01007</Code>
+                <Location>Breda</Location>
+                <DiscontinuedFrom>2027-09-15</DiscontinuedFrom>
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
-                    <Session StartDateTime="2027-04-07T09:00:00" EndDateTime="2027-11-24T17:00:00" />
+                    <Session StartDateTime="2027-09-15T09:00:00" EndDateTime="2027-11-24T17:00:00" />
+                </Sessions>
+            </Class>
+            <Class>
+                <Code>3455-5BRCC01009</Code>
+                <Location>Utrecht</Location>
+                <DiscontinuedFrom>2027-09-17</DiscontinuedFrom>
+                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
+                <Sessions>
+                    <Session StartDateTime="2027-09-17T09:00:00" EndDateTime="2027-11-26T17:00:00" />
                 </Sessions>
             </Class>
         </Classes>
@@ -25261,8 +25724,8 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         <Description><![CDATA[Vergroot je professionele stevigheid en handel met meer vertrouwen bij mentale klachten]]></Description>
         <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Professioneel handelen bij mentale klachten je op</strong></p><ul><li>Je voert met meer vertrouwen gesprekken over mentale gezondheid en psychosociale klachten. </li><li>Je leert mentale kwetsbaarheid en signalen van onveiligheid vroegtijdig herkennen. </li><li>Je ontwikkelt een professionele basis voor begeleiding, samenwerking en passende vervolgstappen.</li></ul><p>In deze module ontwikkel je de vaardigheden voor het werken met mensen met mentale of psychosociale klachten. Je leert hoe je klachtgerichte consulten voert, mentale signalen herkent en professioneel handelt binnen de eerstelijnszorg. Daarbij is veel aandacht voor communicatie, veiligheid, samenwerking en jouw professionele houding. Door praktijkgerichte opdrachten en casuïstiek pas je het geleerde direct toe in je eigen werkomgeving.</p>]]></DescriptionLong>
         <TargetAudience><![CDATA[<p>Deze opleiding is geschikt voor jou </p><ul><li>als je een hbo-bachelor hebt afgerond in Social Work, Maatschappelijk Werk, Psychologie, Sociaal Pedagogische Hulpverlening of Verpleegkunde.</li><li>als je al enkele jaren praktijkervaring binnen de brede GGZ hebt en je wil je specialiseren als praktijkondersteuner in de huisartsenzorg. </li></ul><p>Voor de complete beschrijving bezoek <a href="https://www.poh-ggz.nl/wp-content/uploads/2020/03/Definitief-Functie-en-competentieprofiel-POH-GGZ-2020-versie-1.0-04032020.pdf">het Landelijke Functie-en-competentieprofiel-POH-GGZ-2020</a>.</p><p>Om meer stageplaatsen te stimuleren, biedt SSFH een <a href="https://www.ssfh.nl/vergoedingen/vergoeding">stage- en praktijkvergoeding</a> aan voor stagiairs en (erkende) leerbedrijven. Aanvragen zijn het hele jaar door mogelijk. SSFH bepaalt de voorwaarden. Kun je geen stageplek vinden neem dan <a href="mailto:MVissers@habeoplus.nl">contact </a>op. Wellicht kunnen we je helpen. </p>]]></TargetAudience>
-        <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Deze module is onderdeel van de POH-GGZ opleiding en bouwt op sociaal leren met interactieve en praktijkgerichte leermiddelen. Je werkt in leerteams aan leeractiviteiten onder begeleiding van een docent en experts uit de beroepspraktijk.</p><p>Binnen het leerteam bespreek je opdrachten, geef je elkaar feedback en zoek je samen naar oplossingen voor vraagstukken uit de praktijk. Je eigen ervaring en die van andere deelnemers worden optimaal geïntegreerd in het programma. Het vergroten van je persoonlijke effectiviteit en communicatieve vaardigheden loopt als rode draad door de hele opleiding. Je volgt leeractiviteiten die aansluiten bij je werkcontext en opleidingsbehoefte. Elke module sluit af met een praktijkgerichte eindtoets waarin je een integrale beroepsprestatie demonstreert. Deze aanpak zorgt ervoor dat je direct kunt toepassen wat je leert in jouw werk als praktijkondersteuner GGZ. <br /><br />Ook een <a href="https://habeoplus.nl/incompany">incompany variant</a> behoort tot de mogelijkheden.</p><p><strong>Tijdsinvestering</strong></p><p>Deze module duurt 10 weken en bestaat uit max. 5 bijeenkomsten die tweewekelijks plaatsvinden. De bijeenkomsten zijn op jouw vaste lesdag van 14.00-21.00 uur met een pauze van 17.00-18.00 uur. De dag dat de opleiding start is jouw vaste lesdag. Naast de bijeenkomsten werk je aan leeractiviteiten en bereid je praktijkgerichte eindproducten per module voor, dit kost je zo'n 4 uur per week. Deze module is zo opgezet dat je het goed kunt combineren met je werk- of stageplek van minimaal 8 uur per week bij een huisartsenpraktijk.</p>]]></CourseFormat>
-        <CertValue><![CDATA[<p>Na succesvolle afronding ontvang je een certificaat van de module. Dit certificaat is een bevestiging dat je beschikt over 1 van de 3 module van de totale opleiding POH-GGZ.</p>]]></CertValue>
+        <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Deze module is onderdeel van de POH-GGZ opleiding en is ook los te volgen. De module is opgebouwd uit op sociaal leren met interactieve en praktijkgerichte leermiddelen. Je werkt in leerteams aan leeractiviteiten onder begeleiding van een docent en experts uit de beroepspraktijk.</p><p>Binnen het leerteam bespreek je opdrachten, geef je elkaar feedback en zoek je samen naar oplossingen voor vraagstukken uit de praktijk. Je eigen ervaring en die van andere deelnemers worden optimaal geïntegreerd in het programma. Het vergroten van je persoonlijke effectiviteit en communicatieve vaardigheden loopt als rode draad door de hele opleiding. Je volgt leeractiviteiten die aansluiten bij je werkcontext en opleidingsbehoefte. Elke module sluit af met een praktijkgerichte eindtoets waarin je een integrale beroepsprestatie demonstreert. Deze aanpak zorgt ervoor dat je direct kunt toepassen wat je leert in jouw werk als praktijkondersteuner GGZ. <br /><br />Ook een <a href="https://habeoplus.nl/incompany">incompany variant</a> behoort tot de mogelijkheden.</p><p><strong>Tijdsinvestering</strong></p><p>Deze module duurt 10 weken en bestaat uit max. 5 bijeenkomsten die tweewekelijks plaatsvinden. De bijeenkomsten zijn op jouw vaste lesdag van 14.00-21.00 uur met een pauze van 17.00-18.00 uur. De dag dat de opleiding start is jouw vaste lesdag. Naast de bijeenkomsten werk je aan leeractiviteiten en bereid je praktijkgerichte eindproducten per module voor, dit kost je zo'n 4 uur per week. Deze module is zo opgezet dat je het goed kunt combineren met je werk- of stageplek van minimaal 8 uur per week bij een huisartsenpraktijk.</p>]]></CourseFormat>
+        <CertValue><![CDATA[<p>Na succesvolle afronding ontvang je een certificaat van de module. Met dit certificaat toon je aan dat je 1 van de 3 modules van de opleiding POH-GGZ hebt afgerond.</p>]]></CertValue>
         <Level>HBO</Level>
         <PriceBase>
             <Price from="2026-01-01">
@@ -25348,10 +25811,10 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
         <Language>nl</Language>
         <Duration>100</Duration>
         <Description><![CDATA[Versterk je leiderschap en samenwerking in contact met patiënt, netwerk en ketenpartners]]></Description>
-        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Werken in verbinding je op</strong></p><ul><li>Je staat steviger in je rol en durft duidelijke keuzes te maken in complexe situaties </li><li>Je werkt effectiever samen met huisarts, wijkteam en GGZ-partners </li><li>Je vergroot je overzicht en regie in de dagelijkse praktijk</li></ul><p>In deze module verdiep je je in jouw positie als POH-GGZ binnen de huisartsenpraktijk en het bredere netwerk. Je leert hoe je sterker samenwerkt met andere disciplines en beter gebruikmaakt van de sociale kaart. Daarnaast werk je aan het vergroten van je regie in complexe situaties. Zo groei je van uitvoerend naar meer sturend en verbindend handelen in je rol.</p>]]></DescriptionLong>
+        <DescriptionLong><![CDATA[<p><strong>Dit levert de opleiding Werken in verbinding je op</strong></p><ul><li>Je staat steviger in je rol en durft duidelijke keuzes te maken in complexe situaties.</li><li>Je werkt effectiever samen met huisarts, wijkteam en GGZ-partners.</li><li>Je vergroot je overzicht en regie in de dagelijkse praktijk.</li></ul><p>In deze module verdiep je je in jouw positie als POH-GGZ binnen de huisartsenpraktijk en het bredere netwerk. Je leert hoe je sterker samenwerkt met andere disciplines en beter gebruikmaakt van de sociale kaart. Daarnaast werk je aan het vergroten van je regie in complexe situaties. Zo groei je van uitvoerend naar meer sturend en verbindend handelen in je rol.</p>]]></DescriptionLong>
         <TargetAudience><![CDATA[<p>Deze opleiding is geschikt voor jou </p><ul><li>als je een hbo-bachelor hebt afgerond in Social Work, Maatschappelijk Werk, Psychologie, Sociaal Pedagogische Hulpverlening of Verpleegkunde.</li><li>als je al enkele jaren praktijkervaring binnen de brede GGZ hebt en je wil je specialiseren als praktijkondersteuner in de huisartsenzorg. </li></ul><p>Voor de complete beschrijving bezoek <a href="https://www.poh-ggz.nl/wp-content/uploads/2020/03/Definitief-Functie-en-competentieprofiel-POH-GGZ-2020-versie-1.0-04032020.pdf">het Landelijke Functie-en-competentieprofiel-POH-GGZ-2020</a>.</p><p>Om meer stageplaatsen te stimuleren, biedt SSFH een <a href="https://www.ssfh.nl/vergoedingen/vergoeding">stage- en praktijkvergoeding</a> aan voor stagiairs en (erkende) leerbedrijven. Aanvragen zijn het hele jaar door mogelijk. SSFH bepaalt de voorwaarden. Kun je geen stageplek vinden neem dan <a href="mailto:MVissers@habeoplus.nl">contact </a>op. Wellicht kunnen we je helpen. </p>]]></TargetAudience>
-        <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Deze module is onderdeel van de POH-GGZ opleiding en bouwt op sociaal leren met interactieve en praktijkgerichte leermiddelen. Je werkt in leerteams aan leeractiviteiten onder begeleiding van een docent en experts uit de beroepspraktijk. Binnen het leerteam bespreek je opdrachten, geef je elkaar feedback en zoek je samen naar oplossingen voor vraagstukken uit de praktijk. Je eigen ervaring en die van andere deelnemers worden optimaal geïntegreerd in het programma. Het vergroten van je persoonlijke effectiviteit en communicatieve vaardigheden loopt als rode draad door de hele opleiding. Je volgt leeractiviteiten die aansluiten bij je werkcontext en opleidingsbehoefte. Elke module sluit af met een praktijkgerichte eindtoets waarin je een integrale beroepsprestatie demonstreert. Deze aanpak zorgt ervoor dat je direct kunt toepassen wat je leert in jouw werk als praktijkondersteuner GGZ. <br /><br />Ook een i<a href="https://habeoplus.nl/incompany">ncompany variant </a>behoort tot de mogelijkheden.</p><p><strong>Tijdsinvestering</strong></p><p>Deze module duurt 10 weken en bestaat uit max. 5 bijeenkomsten die tweewekelijks plaatsvinden. De bijeenkomsten zijn op jouw vaste lesdag van 14.00-21.00 uur met een pauze van 17.00-18.00 uur. De dag dat de opleiding start is jouw vaste lesdag. Naast de bijeenkomsten werk je aan leeractiviteiten en bereid je praktijkgerichte eindproducten per module voor, dit kost je zo'n 4 uur per week. Deze module is zo opgezet dat je het goed kunt combineren met je werk- of stageplek van minimaal 8 uur per week bij een huisartsenpraktijk.</p>]]></CourseFormat>
-        <CertValue><![CDATA[<p>Na succesvolle afronding ontvang je een certificaat van de module dat je expertise bevestigt. Dit certificaat is een bevestiging van je beschikt over 1 van de 3 module van de totale opleiding POH-GGZ.</p>]]></CertValue>
+        <CourseFormat><![CDATA[<p><strong>Werkvorm</strong></p><p>Deze module is onderdeel van de POH-GGZ opleiding en bouwt op sociaal leren met interactieve en praktijkgerichte leermiddelen. Je werkt in leerteams aan leeractiviteiten onder begeleiding van een docent en experts uit de beroepspraktijk. Binnen het leerteam bespreek je opdrachten, geef je elkaar feedback en zoek je samen naar oplossingen voor vraagstukken uit de praktijk. Je eigen ervaring en die van andere deelnemers worden optimaal geïntegreerd in het programma. Het vergroten van je persoonlijke effectiviteit en communicatieve vaardigheden loopt als rode draad door de hele opleiding. Je volgt leeractiviteiten die aansluiten bij je werkcontext en opleidingsbehoefte. Elke module sluit af met een praktijkgerichte eindtoets waarin je een integrale beroepsprestatie demonstreert. Deze aanpak zorgt ervoor dat je direct kunt toepassen wat je leert in jouw werk als praktijkondersteuner GGZ. <br /><br />Ook een <a href="https://habeoplus.nl/incompany">incompany variant </a>behoort tot de mogelijkheden.</p><p><strong>Tijdsinvestering</strong></p><p>Deze module duurt 10 weken en bestaat uit max. 5 bijeenkomsten die tweewekelijks plaatsvinden. De bijeenkomsten zijn op jouw vaste lesdag van 14.00-21.00 uur met een pauze van 17.00-18.00 uur. De dag dat de opleiding start is jouw vaste lesdag. Naast de bijeenkomsten werk je aan leeractiviteiten en bereid je praktijkgerichte eindproducten per module voor, dit kost je zo'n 4 uur per week. Deze module is zo opgezet dat je het goed kunt combineren met je werk- of stageplek van minimaal 8 uur per week bij een huisartsenpraktijk.</p>]]></CourseFormat>
+        <CertValue><![CDATA[<p>Na succesvolle afronding ontvang je een certificaat van de module dat je expertise bevestigt. Met dit certificaat toon je aan dat je 1 van de 3 modules van de opleiding POH-GGZ hebt afgerond.</p>]]></CertValue>
         <Level>HBO</Level>
         <PriceBase>
             <Price from="2026-01-01">
@@ -25699,10 +26162,10 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
             <Class>
                 <Code>3485-6FPCR01001</Code>
                 <Location>Breda</Location>
-                <DiscontinuedFrom>2027-01-28</DiscontinuedFrom>
+                <DiscontinuedFrom>2027-04-15</DiscontinuedFrom>
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
-                    <Session StartDateTime="2027-01-28T09:00:00" EndDateTime="2027-04-01T17:00:00" />
+                    <Session StartDateTime="2027-04-15T09:00:00" EndDateTime="2027-06-17T17:00:00" />
                 </Sessions>
             </Class>
             <Class>
@@ -26753,17 +27216,8 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
                 <VatFree>0,00</VatFree>
             </Price>
         </PriceOvernight>
-        <Delivery>instructor-led</Delivery>
+        <Delivery>Virtual Class</Delivery>
         <Classes>
-            <Class>
-                <Code>3635-7BSOF01004</Code>
-                <Location>Breda</Location>
-                <DiscontinuedFrom>2027-02-24</DiscontinuedFrom>
-                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
-                <Sessions>
-                    <Session StartDateTime="2027-02-24T09:00:00" EndDateTime="2027-04-25T17:00:00" />
-                </Sessions>
-            </Class>
             <Class>
                 <Code>3635-7BSOF01005</Code>
                 <Location>Virtual</Location>
@@ -26774,35 +27228,8 @@ zichtbaar bijdraagt aan schoolontwikkeling.]]></Description>
                 </Sessions>
             </Class>
             <Class>
-                <Code>3635-7BSOF01006</Code>
-                <Location>Utrecht</Location>
-                <DiscontinuedFrom>2027-02-24</DiscontinuedFrom>
-                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
-                <Sessions>
-                    <Session StartDateTime="2027-02-24T09:00:00" EndDateTime="2027-04-25T17:00:00" />
-                </Sessions>
-            </Class>
-            <Class>
-                <Code>3635-7BSOF01007</Code>
-                <Location>Breda</Location>
-                <DiscontinuedFrom>2027-04-28</DiscontinuedFrom>
-                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
-                <Sessions>
-                    <Session StartDateTime="2027-04-28T09:00:00" EndDateTime="2027-07-04T17:00:00" />
-                </Sessions>
-            </Class>
-            <Class>
                 <Code>3635-7BSOF01009</Code>
                 <Location>Virtual</Location>
-                <DiscontinuedFrom>2027-04-28</DiscontinuedFrom>
-                <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
-                <Sessions>
-                    <Session StartDateTime="2027-04-28T09:00:00" EndDateTime="2027-07-04T17:00:00" />
-                </Sessions>
-            </Class>
-            <Class>
-                <Code>3635-7BSOF01010</Code>
-                <Location>Utrecht</Location>
                 <DiscontinuedFrom>2027-04-28</DiscontinuedFrom>
                 <DiscontinuedBecause>Inschrijving gesloten: uitvoering start</DiscontinuedBecause>
                 <Sessions>
